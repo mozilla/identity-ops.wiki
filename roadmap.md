@@ -19,3 +19,13 @@
 * 2/18 - 3/4 : migrated zeus logic into nginx and ELB
 * 2/25 - 3/4 : written bigtent and squid proxy chef provisioning logic
 * 2/25 - 3/4 : written auto provisioning logic to call AWS and spin up instances, assign them roles, and pass them to chef for provisioning
+
+3/11
+* 3/4 - 3/11 : spun up region 2 AWS
+* 3/4 - 3/11 : moved master from PHX1 to region 1 AWS
+* 3/4 - 3/11 : load tested/validated that region 1 is ready for prod traffic
+* dynect is changed to balance between AWS region 1 and PHX1
+
+3/18
+* 3/11 - 3/18 : load tested/validated that region 2 is ready for prod traffic
+* dynect is changed to balance between AWS region 1 and AWS region 2
