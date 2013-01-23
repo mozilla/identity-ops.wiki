@@ -29,3 +29,11 @@
 3/18
 * 3/11 - 3/18 : load tested/validated that region 2 is ready for prod traffic
 * dynect is changed to balance between AWS region 1 and AWS region 2
+
+End of Q1/first month of Q2:
+
+Remaining tasks to get us to a truly highly available architecture, ready to graduate from beta:
+* Modify DB architecture to remove single point of failure (single write master)
+  * This is *not* re-evaluating our choice of persistence. It's just making our existing architecture truly fault-tolerant and highly available.
+* Add more performance monitoring to enable later platform improvements
+  * There are many ways we could further scale. To make intelligent choices, we need to gather information about the performance and behavior of our servers.
