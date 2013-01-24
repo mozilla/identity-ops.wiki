@@ -73,3 +73,4 @@
   * Break stuff, verify that alerting monitors fire, verify that app fails as expected
 * Find good email provider
 * Log aggregation
+* Bring up AWS region 3
