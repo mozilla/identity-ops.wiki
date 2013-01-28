@@ -1,5 +1,7 @@
-# Q1 roadmap
+ 
+***
 
+# Q1 roadmap
 2/4
 * 1/28 - 2/4 : chef server built and working
 * 1/28 - 2/4 : completed a mini provisioning test and plan
@@ -32,7 +34,7 @@
 * 3/11 - 3/18 : load tested/validated that region 2 is ready for prod traffic
 * dynect is changed to balance between AWS region 1 and AWS region 2
 
-### State at end of Q1:
+## State at end of Q1:
 * SCL, PHX gone
 * in prod in 2 AWS regions
 * runbooks for AWS deployments & core troubleshooting
@@ -41,7 +43,7 @@
 * monitoring: existing minus some cepmon rate-of-change monitors, implemented in zenoss
 * alerting: existing minus cepmon-triggered stuff
 
-# Q2
+# Q2 roadmap
 
 ## First month of Q2 (or end of Q1):
 **Remaining tasks to get us to a truly highly available architecture, ready to graduate from beta:**
