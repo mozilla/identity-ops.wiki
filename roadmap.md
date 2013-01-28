@@ -1,4 +1,4 @@
-## Q1 roadmap
+# Q1 roadmap
 
 2/4
 * 1/28 - 2/4 : chef server built and working
@@ -40,7 +40,7 @@
   * key differences: server localization & access
 * monitoring: existing minus some cepmon rate-of-change monitors, implemented in zenoss
 * alerting: existing minus cepmon-triggered stuff
-
+# Q2
 ## First month of Q2 (or end of Q1):
 **Remaining tasks to get us to a truly highly available architecture, ready to graduate from beta:**
 
@@ -49,5 +49,5 @@
   * This is *not* re-evaluating our choice of persistence. It's just making our existing architecture truly fault-tolerant and highly available.
 * Add more performance monitoring to enable later platform improvements
   * There are many ways we could further scale. To make intelligent choices, we need to gather information about the performance and behavior of our servers.
-
+## Beyond the first month
 [Additional Operational Improvements](https://github.com/mozilla/identity-ops/wiki/Operational-Improvements-List)
