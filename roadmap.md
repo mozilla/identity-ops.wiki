@@ -35,40 +35,38 @@
 * 3/4 - 3/11 : written db chef provisioning logic
 * 3/4 - 3/11 : ELB configured for db cluster
 * 3/4 - 3/11 : db nagios plugins migrated into zenoss (except for cepmon monitors)
-
-3/18
-* 3/11 - 3/18 : written keysign chef provisioning logic
-* 3/11 - 3/18 : ELB configured for keysign cluster
-* 3/11 - 3/18 : keysign nagios plugins migrated into zenoss (except for cepmon monitors)
-* 3/11 - 3/18 : established VPN to PHX1
+* 3/4 - 3/11 : written keysign chef provisioning logic
+* 3/4 - 3/11 : ELB configured for keysign cluster
+* 3/4 - 3/11 : keysign nagios plugins migrated into zenoss (except for cepmon monitors)
+* 3/4 - 3/11 : established VPN to PHX1
 * **milestone : internet client can login using persona in AWS**
 
-3/25
-* 3/18 - 3/25 : written bigtent and squid proxy chef provisioning logic
-* 3/18 - 3/25 : ELB configured for bigtent and squid clusters
-* 3/18 - 3/25 : bigtent and squid  nagios plugins migrated into zenoss (except for cepmon monitors)
+3/18
+* 3/11 - 3/18 : written bigtent and squid proxy chef provisioning logic
+* 3/11 - 3/18 : ELB configured for bigtent and squid clusters
+* 3/11 - 3/18 : bigtent and squid  nagios plugins migrated into zenoss (except for cepmon monitors)
 * **milestone : internet client can login with a yahoo address using yahoo bigtent**
 * **milestone : all existing monitoring has been migrated to Zenoss**
 
-4/1
-* 3/25 - 3/1 : load tested/validated that region 1 is ready for prod traffic
-* 3/25 - 4/1 : full security group logic is in place replicating existing physical network
+3/25
+* 3/18 - 3/25 : load tested/validated that region 1 is ready for prod traffic
+* 3/18 - 3/25 : full security group logic is in place replicating existing physical network
 * **milestone : security : network security is in place and all tiers use proxies for communication**
 * **milestone : load testing complete for region 1**
 
-4/8
-* 4/1 - 4/8 : moved master from PHX1 to region 1 AWS
+4/1
+* 3/25 - 4/1 : moved master from PHX1 to region 1 AWS
 * dynect is changed to balance between AWS region 1 and PHX1. SCL2 sits running as a backup
 * **milestone : all db writes are now going to AWS**
 * **milestone : AWS region 1 is live in production, SCL2 no longer receives traffic**
 
-4/15
-* 4/1 - 4/15 : spun up region 2 AWS
-* 4/1 - 4/15 : determined how to do log processing (logstash?) and pump data into zenoss
+4/8
+* 3/25 - 4/8 : spun up region 2 AWS
+* 3/25 - 4/8 : determined how to do log processing (logstash?) and pump data into zenoss
 
-4/22
-* 4/15 - 4/22 : load tested/validated that region 2 is ready for prod traffic
-* 4/8 - 4/22 : written auto provisioning logic to call AWS and spin up instances, assign them roles, and pass them to chef for provisioning
+4/15
+* 4/8 - 4/15 : load tested/validated that region 2 is ready for prod traffic
+* 4/1 - 4/15 : written auto provisioning logic to call AWS and spin up instances, assign them roles, and pass them to chef for provisioning
 * dynect is changed to balance between AWS region 1 and AWS region 2
 * **milestone : persona is fully hosted in AWS multi-region**
 
