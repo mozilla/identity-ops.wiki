@@ -15,7 +15,7 @@
 * 2/4 - 2/18 : completed a mini provisioning test and plan
 * 2/11 - 2/18 : written the webhead chef provisioning logic
 * 2/11 - 2/18 : written the nginx chef provisioning logic and carried over existing nginx routing logic
-* **milestone : chef can fully provision webheads
+* **milestone : chef can fully provision webheads**
 
 2/25
 * 2/18 - 2/25 : written the zenoss server provisioning logic and have a running zenoss server
