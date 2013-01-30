@@ -1,7 +1,7 @@
  
 ***
 
-# Q1 roadmap
+# DRAFT Q1 roadmap
 2/4
 * 1/28 - 2/4 : roadmap defined and signed off
 * 1/28 - 2/4 : technology stack justification written and shared
