@@ -74,8 +74,8 @@
 * Final day to turn down servers at SCL2
 
 ## State at end of Q1:
-* SCL, PHX gone
-* in prod in 2 AWS regions
+* SCL2 is dark
+* in prod in 1 AWS region
 * runbooks for AWS deployments & core troubleshooting
 * move stage to AWS
   * key differences: server localization & access
@@ -83,6 +83,9 @@
 * alerting: existing minus cepmon-triggered stuff
 
 # Q2 roadmap
+
+## First 2 weeks
+* bring up 2nd AWS region and turn down PHX1
 
 ## First month of Q2 (or end of Q1):
 **Remaining tasks to get us to a truly highly available architecture, ready to graduate from beta:**
