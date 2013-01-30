@@ -1,3 +1,5 @@
+Why change from provisioning BrowerID with [Puppet](https://puppetlabs.com/puppet/puppet-open-source/) to provisioning it with [Chef](http://www.opscode.com/chef/)? Why change from monitoring with the current monitoring stack to monitoring with [Zenoss](http://community.zenoss.org/index.jspa)?
+
 # Background
 In October 2011 puppet provisioning code for Browserid began being developed by PeteF. This puppet code was built on top of the existing puppet provisioning framework in use by Mozilla Services Operations that was started in May 2010 to provision Firefox Sync, at the time called Weave. The "weave" puppet code was built on top of a fork of the minimal existing puppet code developed by IT Infrastructure.
 
