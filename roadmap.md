@@ -2,43 +2,74 @@
 ***
 
 # DRAFT Q1 roadmap
+
 2/4
 * 1/28 - 2/4 : roadmap defined and signed off
 * 1/28 - 2/4 : technology stack justification written and shared
 
 2/11
 * 2/4 - 2/11 : chef server built and working
+* 2/4 - 2/11 : established 1 region VPC
 
 2/18
 * 2/4 - 2/18 : completed a mini provisioning test and plan
 * 2/11 - 2/18 : written the webhead chef provisioning logic
+* 2/11 - 2/18 : written the nginx chef provisioning logic and carried over existing nginx routing logic
 
 2/25
-* 2/11 - 2/25 : written the zenoss server provisioning logic and have a running zenoss server
-* 2/11 - 2/25 : established 1 region VPC with VPN to PHX1 and full security group logic in place replicating existing physical network
-* 2/18 - 2/25 : written keysigner and swebhead chef provisioning logic
+* 2/18 - 2/25 : written the zenoss server provisioning logic and have a running zenoss server
+* 2/18 - 2/25 : zeus routing logic is converted into nginx logic
 
 3/4
-* 2/25 - 3/4 : written dbwriter and db chef provisioning logic
-* 2/25 - 3/4 : have replicated nagios plugin monitoring in zenoss
+* 2/25 - 3/4 : ELB is setup and sending traffic to the webhead
+* 2/25 - 3/4 : zenoss is doing basic http checks of the webhead and the public ELB IP
+* **milestone : internet client can fetch persona main page from AWS traversing ELB**
+* **milestone : admin can see the monitored availability and performance of the webhead**
 
 3/11
-* 2/25 - 3/11 : determined how to do log processing (logstash?) and pump data into zenoss
-* 2/25 - 3/11 : migrated zeus logic into nginx and ELB
-* 3/4 - 3/11 : written bigtent and squid proxy chef provisioning logic
+* 3/4 - 3/11 : webhead nagios plugins migrated into zenoss (except for cepmon monitors)
+* 3/4 - 3/11 : written swebhead chef provisioning logic
+* 3/4 - 3/11 : ELB configured for swebhead cluster
+* 3/4 - 3/11 : swebhead nagios plugins migrated into zenoss (except for cepmon monitors)
+* 3/4 - 3/11 : written db chef provisioning logic
+* 3/4 - 3/11 : ELB configured for db cluster
+* 3/4 - 3/11 : db nagios plugins migrated into zenoss (except for cepmon monitors)
 
 3/18
-* 3/4 - 3/18 : written auto provisioning logic to call AWS and spin up instances, assign them roles, and pass them to chef for provisioning
-* 3/11 - 3/18 : moved master from PHX1 to region 1 AWS
+* 3/11 - 3/18 : written keysign chef provisioning logic
+* 3/11 - 3/18 : ELB configured for keysign cluster
+* 3/11 - 3/18 : keysign nagios plugins migrated into zenoss (except for cepmon monitors)
+* 3/11 - 3/18 : established VPN to PHX1
+* **milestone : internet client can login using persona in AWS**
 
 3/25
-* 3/18 - 3/25 : load tested/validated that region 1 is ready for prod traffic
-* dynect is changed to balance between AWS region 1 and PHX1
-* 3/11 - 3/25 : spun up region 2 AWS
+* 3/18 - 3/25 : written bigtent and squid proxy chef provisioning logic
+* 3/18 - 3/25 : ELB configured for bigtent and squid clusters
+* 3/18 - 3/25 : bigtent and squid  nagios plugins migrated into zenoss (except for cepmon monitors)
+* **milestone : internet client can login with a yahoo address using yahoo bigtent**
+* **milestone : all existing monitoring has been migrated to Zenoss**
 
 4/1
-* 3/25 - 4/1 : load tested/validated that region 2 is ready for prod traffic
+* 3/25 - 3/1 : load tested/validated that region 1 is ready for prod traffic
+* 3/25 - 4/1 : full security group logic is in place replicating existing physical network
+* **milestone : security : network security is in place and all tiers use proxies for communication**
+* **milestone : load testing complete for region 1**
+
+4/8
+* 4/1 - 4/8 : moved master from PHX1 to region 1 AWS
+* dynect is changed to balance between AWS region 1 and PHX1. SCL2 sits running as a backup
+* **milestone : all db writes are now going to AWS**
+* **milestone : AWS region 1 is live in production, SCL2 no longer receives traffic**
+
+4/15
+* 4/1 - 4/15 : spun up region 2 AWS
+* 4/1 - 4/15 : determined how to do log processing (logstash?) and pump data into zenoss
+
+4/22
+* 4/15 - 4/22 : load tested/validated that region 2 is ready for prod traffic
+* 4/8 - 4/22 : written auto provisioning logic to call AWS and spin up instances, assign them roles, and pass them to chef for provisioning
 * dynect is changed to balance between AWS region 1 and AWS region 2
+* **milestone : persona is fully hosted in AWS multi-region**
 
 4/30
 * Final day to turn down servers at SCL2
