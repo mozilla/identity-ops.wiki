@@ -49,5 +49,3 @@ Zenoss is a monitoring framework which provides a unified interface to both perf
 Our current monitoring system sees each different data point as a discrete unrelated object. By convention we group data points into statsd namespaces to imply relationships. However, none of the consumers of the statsd data (graphite/pencil, cepmon) understand the relationships implied by the statsd naming conventions. All grouping of data points for purposes of visualizing them together or ease of management is done by hand (pencil dashboard configs, nagios service groups).
 
 Zenoss applies data point, threshold and data visualization configuration in templates which are applied to hierarchal groups. These groups allow you to apply a template once to a group of devices and begin gathering data and alerting on those new data points for all devices at that point in the hierarchy and below. This makes it very easy to manage the relationship between what data points you want to monitor and the what devices you want to monitor those data points on.
-
-## Synthetic Monitoring
