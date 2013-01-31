@@ -18,35 +18,32 @@
 * **milestone : chef can fully provision webheads**
 
 2/25
-* 2/18 - 2/25 : written the zenoss server provisioning logic and have a running zenoss server
 * 2/18 - 2/25 : zeus routing logic is converted into nginx logic
+* 2/18 - 2/25 : written the nagios chef provisioning logic
+* 2/18 - 2/25 : basic webhead nagios checks created
+* **milestone : admin can see the monitored availability and performance of the webhead**
 
 3/4
 * 2/25 - 3/4 : ELB is setup and sending traffic to the webhead
-* 2/25 - 3/4 : zenoss is doing basic http checks of the webhead and the public ELB IP
+* 2/18 - 2/25 : basic webhead nagios checks against the ELB created
 * **milestone : internet client can fetch persona main page from AWS traversing ELB**
-* **milestone : admin can see the monitored availability and performance of the webhead**
 
 3/11
-* 3/4 - 3/11 : webhead nagios plugins migrated into zenoss (except for cepmon monitors)
 * 3/4 - 3/11 : written swebhead chef provisioning logic
 * 3/4 - 3/11 : ELB configured for swebhead cluster
-* 3/4 - 3/11 : swebhead nagios plugins migrated into zenoss (except for cepmon monitors)
 * 3/4 - 3/11 : written db chef provisioning logic
 * 3/4 - 3/11 : ELB configured for db cluster
-* 3/4 - 3/11 : db nagios plugins migrated into zenoss (except for cepmon monitors)
 * 3/4 - 3/11 : written keysign chef provisioning logic
 * 3/4 - 3/11 : ELB configured for keysign cluster
-* 3/4 - 3/11 : keysign nagios plugins migrated into zenoss (except for cepmon monitors)
 * 3/4 - 3/11 : established VPN to PHX1
+* 3/4 - 3/11 : basic swebhead db and keysign nagios checks created
 * **milestone : internet client can login using persona in AWS**
 
 3/18
 * 3/11 - 3/18 : written bigtent and squid proxy chef provisioning logic
 * 3/11 - 3/18 : ELB configured for bigtent and squid clusters
-* 3/11 - 3/18 : bigtent and squid  nagios plugins migrated into zenoss (except for cepmon monitors)
+* 3/11 - 3/18 : basic bigtent and squid proxy nagios checks created
 * **milestone : internet client can login with a yahoo address using yahoo bigtent**
-* **milestone : all existing monitoring has been migrated to Zenoss**
 
 3/25
 * 3/18 - 3/25 : load tested/validated that region 1 is ready for prod traffic
