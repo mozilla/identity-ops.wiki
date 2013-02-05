@@ -3,8 +3,8 @@ Why change from provisioning BrowerID with [Puppet](https://puppetlabs.com/puppe
 # Background
 In October 2011 puppet provisioning code for Browserid began being developed by PeteF. This puppet code was built on top of the existing puppet provisioning framework in use by Mozilla Services Operations that was started in May 2010 to provision Firefox Sync, at the time called Weave. The "weave" puppet code was built on top of a fork of the minimal existing puppet code developed by IT Infrastructure.
 
-# Provisioning
-Here are a few topics which have driven the decision to move to using Chef for provisioning our EC2 instances. These findings are based on six months using Puppet and a year using Chef and consequently may have errors.
+# Summary
+Here are a few topics which have driven the decision to move to using Chef for provisioning our EC2 instances of BrowserID. These findings are based on only six months using Puppet and a year using Chef and consequently may contain misunderstandings of how each product functions. Some of the elements of Puppet described below are related to our specific use of Puppet and some are related to Puppet as a product.
 
 ## Node classification and role definition
 Puppet classifies hosts using [external node classifiers](http://docs.puppetlabs.com/guides/external_nodes.html). This enables you to develop your own integration between puppet and an existing inventory system or homegrown host-to-function mapping datastore. Puppet Enterprise also includes a graphical web UI driven ENC. Our ENC is a homegrown perl script that is difficult to maintain and uses host name munging to determine a node's classification. 
