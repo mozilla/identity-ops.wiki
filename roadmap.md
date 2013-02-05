@@ -1,7 +1,7 @@
  
 ***
 
-# DRAFT Q1 roadmap
+# Q1 roadmap
 
 2/4
 * 1/28 - 2/4 : roadmap defined and signed off
