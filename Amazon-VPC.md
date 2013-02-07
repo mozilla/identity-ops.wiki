@@ -33,3 +33,6 @@ Amazon's official Node SDK:
 And there are other node libs:
 * https://npmjs.org/package/awssum
 * http://www.livelycode.com/aws-lib/
+
+Amazon's official Ruby SDK:
+* http://aws.amazon.com/sdkforruby/
