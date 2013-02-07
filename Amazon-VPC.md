@@ -33,7 +33,7 @@ Amazon's official Node SDK:
 
 And there are other node libs:
 * https://npmjs.org/package/awssum
-* http://www.livelycode.com/aws-lib/
+* http://www.livelycode.com/aws-lib/ (IIRC awsbox uses this one)
 
 Amazon's official Ruby SDK:
 * http://aws.amazon.com/sdkforruby/
@@ -42,4 +42,4 @@ Not sure if this is helpful, but it looks like there is a tool called "Cloud For
 
 * http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/Welcome.html
 * http://community.cloudsidekick.com/blog/chef-and-cloud-formation
-* http://aws.amazon.com/cloudformation/aws-cloudformation-articles-and-tutorials/ (provides a link to a pdf)
+* http://aws.amazon.com/cloudformation/aws-cloudformation-articles-and-tutorials/ (provides a link to a pdf about integrating with chef)
