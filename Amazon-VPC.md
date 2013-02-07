@@ -12,7 +12,8 @@ A table of most?all? of Amazon's VPC related docs:
 http://docs.aws.amazon.com/AmazonVPC/latest/UserGuide/Welcome.html
 
 A good blog post from someone who's transitioned from EC2 to VPC (it might be more helpful to start here and then read the Amazon docs):
-http://blog.engineering.kiip.me/post/12288961849/ec2-to-vpc-transition-worth-doing
+* http://blog.engineering.kiip.me/post/12288961849/ec2-to-vpc-transition-worth-doing
+* http://blog.engineering.kiip.me/post/14317098482/ec2-to-vpc-executing-a-zero-downtime-migration
 
 A short video if you don't want to read anything just yet but just want a (very) high level overview:
 http://www.youtube.com/watch?v=rv7-ec9Wt_U
