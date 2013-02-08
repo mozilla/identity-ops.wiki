@@ -30,3 +30,11 @@ Outstanding questions
     ssh -o StrictHostKeyChecking=no -i ~/.ssh/svcops-sl62-base-key-us-west-2.pem ec2-user@$EC2_PUBLIC_NAME '
     sudo yum install -y https://opscode-omnitruck-release.s3.amazonaws.com/el/6/x86_64/chef-server-11.0.4-1.el6.x86_64.rpm
     sudo chef-server-ctl reconfigure'
+
+# Post Setup Config
+    # This only ever need be done once
+    bin/ec2-allocate-address --region us-west-2 \
+      | tee ec2-elastic-ip.$myid.txt
+    EC2_ELASTIC_IP="`awk '$1 == "ADDRESS" {print $2}' ec2-elastic-ip.$myid.txt`"
+    
+    bin/ec2-associate-address -i $EC2_INSTANCE_ID $EC2_ELASTIC_IP --region us-west-2
