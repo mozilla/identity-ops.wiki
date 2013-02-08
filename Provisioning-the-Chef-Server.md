@@ -33,7 +33,7 @@ Outstanding questions
       echo -n "."
       sleep 2
     done
-    ssh -o StrictHostKeyChecking=no -i ~/.ssh/svcops-sl62-base-key-us-west-2.pem ec2-user@$EC2_PUBLIC_NAME '
+    ssh -o StrictHostKeyChecking=no -i ~/.ssh/svcops-sl62-base-key-us-west-2.pem root@$EC2_PUBLIC_NAME '
     sudo yum install -y https://opscode-omnitruck-release.s3.amazonaws.com/el/6/x86_64/chef-server-11.0.4-1.el6.x86_64.rpm
     sudo chef-server-ctl reconfigure'
 
