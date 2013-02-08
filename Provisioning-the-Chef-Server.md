@@ -18,6 +18,7 @@ Outstanding questions
     bin/ec2-run-instances ami-5867ec68 \
       --instance-type m1.small \
       --group chef-server \
+      --group svcops-sl62-base-secgroup \
       --key svcops-sl62-base-key-us-west-2 \
       | tee ec2-instance.$myid.txt
     EC2_INSTANCE_ID="`awk '$1 == "INSTANCE" {print $2}' ec2-instance.$myid.txt`"
