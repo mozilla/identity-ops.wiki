@@ -38,3 +38,4 @@ Outstanding questions
     EC2_ELASTIC_IP="`awk '$1 == "ADDRESS" {print $2}' ec2-elastic-ip.$myid.txt`"
     
     bin/ec2-associate-address -i $EC2_INSTANCE_ID $EC2_ELASTIC_IP --region us-west-2
+    bin/ec2-reboot-instances $EC2_INSTANCE_ID
