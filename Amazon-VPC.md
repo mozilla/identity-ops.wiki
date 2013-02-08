@@ -5,7 +5,7 @@ You can think of Amazon's VPC (Virtual Private Cloud) as a way of provisioning a
 This is Amazon's overview:
 http://docs.aws.amazon.com/AmazonVPC/latest/UserGuide/VPC_Introduction.html
 
-Amazon's quick startup guide:
+Amazon's quick startup guide (walks you through creating one via the web portal):
 http://docs.aws.amazon.com/AmazonVPC/latest/GettingStartedGuide/ExerciseOverview.html
 
 A table of most?all? of Amazon's VPC related docs:
