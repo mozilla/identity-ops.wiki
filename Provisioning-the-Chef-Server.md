@@ -8,12 +8,17 @@ Bootstrapping a Chef server
 Outstanding questions
 * How do we provide HA for the chef server or cross region data replication to be able to host it in multiple regions
 
+# Establish Chef Server Security Group
+    bin/ec2-add-group chef-server --description "Group to enable chef-server to be reached over 443 globally"
+    bin/ec2-authorize chef-server --protocol tcp -p 443 # enable all internet clients to talk to the chef server over https
+    bin/ec2-authorize chef-server --protocol tcp -p 22 --cidr 63.245.208.0/20 # enable mozilla IPs to SSH
+
 # Provision Chef 11 on EC2
 
     myid="`date +%Y%m%d-%H%M%S`"; \
     bin/ec2-run-instances ami-5867ec68 \
       --instance-type m1.small \
-      --group svcops-sl62-base-secgroup \
+      --group chef-server \
       --key svcops-sl62-base-key-us-west-2 \
       | tee ec2-instance.$myid.txt
     EC2_INSTANCE_ID="`awk '$1 == "INSTANCE" {print $2}' ec2-instance.$myid.txt`"
