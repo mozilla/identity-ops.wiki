@@ -22,6 +22,7 @@ Outstanding questions
       --key svcops-sl62-base-key-us-west-2 \
       | tee ec2-instance.$myid.txt
     EC2_INSTANCE_ID="`awk '$1 == "INSTANCE" {print $2}' ec2-instance.$myid.txt`"
+    bin/ec2-create-tags $EC2_INSTANCE_ID --tag Name=chef-server --tag Type=chef-server
     EC2_AVAILABILITY_ZONE="`awk '$1 == "INSTANCE" {print $8}' ec2-instance.$myid.txt`"
     unset EC2_PUBLIC_NAME
     while [ "${EC2_PUBLIC_NAME%compute.amazonaws.com}" = "${EC2_PUBLIC_NAME}" ]; do
