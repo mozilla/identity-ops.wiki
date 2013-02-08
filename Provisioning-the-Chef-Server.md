@@ -39,3 +39,12 @@ Outstanding questions
     
     bin/ec2-associate-address -i $EC2_INSTANCE_ID $EC2_ELASTIC_IP --region us-west-2
     bin/ec2-reboot-instances $EC2_INSTANCE_ID
+
+    while [ "${EC2_PUBLIC_NAME%compute.amazonaws.com}" = "${EC2_PUBLIC_NAME}" ]; do
+      EC2_PUBLIC_NAME="`bin/ec2-describe-instances $EC2_INSTANCE_ID | awk '$1 == "INSTANCE" {print $4}'`"
+      sleep 1
+    done
+    while ! ssh -o StrictHostKeyChecking=no -i ~/.ssh/svcops-sl62-base-key-us-west-2.pem root@$EC2_PUBLIC_NAME 'true' 2>/dev/null; do
+      echo -n "."
+      sleep 2
+    done
