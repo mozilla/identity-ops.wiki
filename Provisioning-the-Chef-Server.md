@@ -11,7 +11,6 @@ Outstanding questions
 # Establish Chef Server Security Group
     bin/ec2-add-group chef-server --description "Group to enable chef-server to be reached over 443 globally"
     bin/ec2-authorize chef-server --protocol tcp -p 443 # enable all internet clients to talk to the chef server over https
-    bin/ec2-authorize chef-server --protocol tcp -p 22 --cidr 63.245.208.0/20 # enable mozilla IPs to SSH
 
 # Provision Chef 11 on EC2
 
