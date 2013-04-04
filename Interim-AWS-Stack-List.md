@@ -34,3 +34,4 @@ This page lists existing stacks in AWS and their ELB names. This is an interim w
  * yahoo.login.anosrep.org
  * desired_capacity : 3
  * instance type : m1.small
+* ssh : root@54.244.13.235
