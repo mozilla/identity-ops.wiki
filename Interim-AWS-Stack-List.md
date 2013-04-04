@@ -21,6 +21,7 @@ This page lists existing stacks in AWS and their ELB names. This is an interim w
  * login.anosrep.org
  * desired_capacity : 3
  * instance type : m1.small
+ * example instance : 10.148.29.196
 * w-login-anosrep-org-0404-2127218791.us-west-2.elb.amazonaws.com
  * static.login.anosrep.org
  * verifier.login.anosrep.org
@@ -30,6 +31,7 @@ This page lists existing stacks in AWS and their ELB names. This is an interim w
  * none
  * desired_capacity : 2
  * instance type : m1.small
+ * example instance : 10.148.29.143
 * bt-login-anosrep-org-0404-83502612.us-west-2.elb.amazonaws.com
  * yahoo.login.anosrep.org
  * desired_capacity : 3
