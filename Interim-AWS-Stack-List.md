@@ -5,11 +5,14 @@ This page lists existing stacks in AWS and their ELB names. This is an interim w
  * yahoo.login.persona.org
  * desired_capacity : 3
  * instance type : m1.small
+ * admin : root@54.244.8.9
+ * members : 10.148.37.8 10.148.35.76 10.148.33.156
 * bt-login-persona-org-0325-687039990.us-east-1.elb.amazonaws.com
  * yahoo.login.persona.org
  * desired_capacity : 3
  * instance type : m1.small
-
+ * admin : root@54.236.109.242
+ * members : 10.148.35.60 10.148.33.123 10.148.37.36
 # Stack 0326 : Staging bigtent
 * bt-login-anosrep-org-0326-1243940736.us-west-2.elb.amazonaws.com
  * yahoo.login.anosrep.org
