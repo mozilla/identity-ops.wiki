@@ -59,6 +59,7 @@ This page lists existing stacks in AWS and their ELB names. This is an interim w
  * yahoo.login.persona.org
  * desired_capacity : 3
  * instance type : m1.small
+ * root@54.236.214.156
 * bt-login-persona-org-0410-785858900.us-east-1.elb.amazonaws.com
  * yahoo.login.persona.org
  * desired_capacity : 3
