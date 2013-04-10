@@ -52,3 +52,10 @@ This page lists existing stacks in AWS and their ELB names. This is an interim w
  * instance type : m1.small
  * example instance : 10.148.29.7
 * ssh : root@50.112.184.50
+
+# Stack 0410 : Production bigtent w/ temp email address logging
+* bt-login-persona-org-0410-2059723931.us-west-2.elb.amazonaws.com
+ * yahoo.login.persona.org
+ * desired_capacity : 3
+ * instance type : m1.small
+* 
