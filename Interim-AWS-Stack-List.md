@@ -19,36 +19,36 @@ This page lists existing stacks in AWS and their ELB names. This is an interim w
  * desired_capacity : 3
  * instance type : m1.small
 
-# Stack 0407 : Staging bigtent, webhead, keysign, dbwrite. Gene builds dbread
-* w-anosrep-org-0407-73286410.us-west-2.elb.amazonaws.com
+# Stack 0409 : Staging bigtent, webhead, keysign, dbwrite. Gene builds dbread
+* w-anosrep-org-0409-665401344.us-west-2.elb.amazonaws.com
  * login.anosrep.org
  * desired_capacity : 3
  * instance type : m1.small
- * example instance : 10.148.29.91
-* w-login-anosrep-org-0407-116982433.us-west-2.elb.amazonaws.com
+ * example instance : 10.148.29.185
+* w-login-anosrep-org-0409-435976110.us-west-2.elb.amazonaws.com
  * static.login.anosrep.org
  * verifier.login.anosrep.org
  * desired_capacity : 3
  * instance type : m1.small
- * example instance : 10.148.29.91
-* diresworb-org-0407-1177889403.us-west-2.elb.amazonaws.com
+ * example instance : 10.148.29.185
+* diresworb-org-0409-1884788485.us-west-2.elb.amazonaws.com
  * diresworb.org
  * desired_capacity : 3
  * instance type : m1.small
- * example instance : 10.148.29.91
-* internal-keysign-0407-1093224171.us-west-2.elb.amazonaws.com
+ * example instance : 10.148.29.185
+* keysign
  * none
  * desired_capacity : 2
  * instance type : m1.small
- * example instance : 10.148.29.254
-* internal-dbwrite-0407-1482499868.us-west-2.elb.amazonaws.com
+ * example instance : 10.148.27.98
+* dbwrite
  * none
  * desired_capacity : 2
  * instance type : m1.small
- * example instance : 10.148.27.138
-* bt-login-anosrep-org-0407-1507247837.us-west-2.elb.amazonaws.com
+ * example instance : 10.148.25.181
+* bt-login-anosrep-org-0409-233098278.us-west-2.elb.amazonaws.com
  * yahoo.login.anosrep.org
  * desired_capacity : 3
  * instance type : m1.small
- * example instance : 10.148.29.8
-* ssh : root@54.244.13.235
+ * example instance : 10.148.29.7
+* ssh : root@50.112.184.50
