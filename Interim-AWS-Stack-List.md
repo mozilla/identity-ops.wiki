@@ -63,3 +63,4 @@ This page lists existing stacks in AWS and their ELB names. This is an interim w
  * yahoo.login.persona.org
  * desired_capacity : 3
  * instance type : m1.small
+* root@50.112.185.39
