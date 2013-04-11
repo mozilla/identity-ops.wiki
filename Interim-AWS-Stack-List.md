@@ -46,6 +46,15 @@ This page lists existing stacks in AWS and their ELB names. This is an interim w
  * desired_capacity : 3
  * instance type : m1.small
  * example instance : 10.148.29.7
+* internal-dbread-univ-1694419517.us-west-2.elb.amazonaws.com
+ * desired_capacity : 3
+ * instance type : m1.large
+ * example instance : 10.148.29.40
+* 10.148.27.92
+ * DB Master
+ * desired_capacity : 1
+ * instance type : m1.large
+ * example instance : 10.148.29.40
 * ssh : root@50.112.184.50
 
 # Stack 0410 : Production bigtent w/ temp email address logging
