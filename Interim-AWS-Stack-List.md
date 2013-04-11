@@ -14,7 +14,7 @@ This page lists existing stacks in AWS and their ELB names. This is an interim w
  * admin : root@54.236.109.242
  * members : 10.148.35.60 10.148.33.123 10.148.37.36
 
-# Stack 0409 : Staging bigtent, webhead, keysign, dbwrite. Gene builds dbread
+# Stack 0409 : Staging full stack
 * w-anosrep-org-0409-665401344.us-west-2.elb.amazonaws.com
  * login.anosrep.org
  * desired_capacity : 3
