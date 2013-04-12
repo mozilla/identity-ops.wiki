@@ -40,7 +40,7 @@ This page lists existing stacks in AWS and their ELB names. This is an interim w
  * none
  * desired_capacity : 2
  * instance type : m1.small
- * example instance : 10.148.25.181
+ * example instance : 10.148.25.181 10.148.29.150
 * bt-login-anosrep-org-0409-233098278.us-west-2.elb.amazonaws.com
  * yahoo.login.anosrep.org
  * desired_capacity : 3
