@@ -1,19 +1,5 @@
 This page lists existing stacks in AWS and their ELB names. This is an interim workaround until we have Route53 autonaming setup.
 
-# Stack 0325 : Production bigtent
-* bt-login-persona-org-0325-1155850721.us-west-2.elb.amazonaws.com
- * yahoo.login.persona.org
- * desired_capacity : 3
- * instance type : m1.small
- * admin : root@54.244.8.9
- * members : 10.148.37.8 10.148.35.76 10.148.33.156
-* bt-login-persona-org-0325-687039990.us-east-1.elb.amazonaws.com
- * yahoo.login.persona.org
- * desired_capacity : 3
- * instance type : m1.small
- * admin : root@54.236.109.242
- * members : 10.148.35.60 10.148.33.123 10.148.37.36
-
 # Stack 0409 : Staging full stack
 * w-anosrep-org-0409-665401344.us-west-2.elb.amazonaws.com
  * login.anosrep.org
@@ -57,14 +43,4 @@ This page lists existing stacks in AWS and their ELB names. This is an interim w
  * example instance : 10.148.27.92
 * ssh : root@50.112.184.50
 
-# Stack 0410 : Production bigtent w/ temp email address logging
-* bt-login-persona-org-0410-2059723931.us-west-2.elb.amazonaws.com
- * yahoo.login.persona.org
- * desired_capacity : 3
- * instance type : m1.small
- * root@54.236.214.156
-* bt-login-persona-org-0410-785858900.us-east-1.elb.amazonaws.com
- * yahoo.login.persona.org
- * desired_capacity : 3
- * instance type : m1.small
-* root@50.112.185.39
+# Stack 0412 : Production bigtent running browserid-bigtent-0.2013.01.17-17.el6_114414.x86_64.rpm
