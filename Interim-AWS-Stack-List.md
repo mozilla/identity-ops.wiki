@@ -308,6 +308,24 @@ instance_ip_list
 * detailed cloudwatch monitoring
 * new AMIs
 * KPI enabled
+* live in Dynect
+```
+name
+old physical IP
+ELB
+
+anosrep.org login.anosrep.org www.anosrep.org
+63.245.209.240
+w-anosrep-org-0417-1536707550.us-west-2.elb.amazonaws.com
+
+static.login.anosrep.org verifier.login.anosrep.org
+63.245.209.239
+w-login-anosrep-org-0417-367981232.us-west-2.elb.amazonaws.com
+
+yahoo.login.anosrep.org google.login.anosrep.org microsoft.login.anosrep.org
+63.245.209.242
+bt-login-anosrep-org-0417-1915421664.us-west-2.elb.amazonaws.com
+```
 ```
 instances
 {
