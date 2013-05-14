@@ -1007,106 +1007,102 @@ instance_ip_list
 "10.148.29.40 10.148.27.64 10.148.29.106 10.148.29.130 10.148.28.206 10.148.27.225 10.148.25.98 10.148.27.187 10.148.29.131 10.148.25.19 10.148.27.92 10.148.27.253 10.148.29.123 10.148.25.96 10.148.25.97 10.148.27.65 10.148.25.68 10.148.25.14 10.148.25.150 10.148.27.66 10.148.25.234 10.148.29.13 10.148.29.84 10.148.27.218"
 ```
 
-# Stack 0515 : Production
+# Stack 0516 : Production
 ## us-east-1
 ```
 instances
 {
-    "i-2bf12846": {
-        "Name": "identity-prod-prod-dbwrite-0515",
-        "private_ip_address": "10.146.33.66"
+    "i-203b9b48": {
+        "Name": "identity-prod-prod-webhead-0516",
+        "private_ip_address": "10.146.35.184"
     },
-    "i-326b1b5a": {
-        "Name": "identity-prod-prod-webhead-0515",
-        "private_ip_address": "10.146.37.149"
+    "i-223b9b4a": {
+        "Name": "identity-prod-prod-webhead-0516",
+        "private_ip_address": "10.146.35.182"
     },
-    "i-346b1b5c": {
-        "Name": "identity-prod-prod-keysign-0515",
-        "private_ip_address": "10.146.37.202"
+    "i-243b9b4c": {
+        "Name": "identity-prod-prod-webhead-0516",
+        "private_ip_address": "10.146.35.183"
     },
-    "i-366b1b5e": {
-        "Name": "identity-prod-prod-proxy-0515",
-        "private_ip_address": "10.146.37.209"
+    "i-2a605646": {
+        "Name": "identity-prod-prod-webhead-0516",
+        "private_ip_address": "10.146.33.240"
+    },
+    "i-383b9b50": {
+        "Name": "identity-prod-prod-admin-0516",
+        "private_ip_address": "10.146.34.49"
+    },
+    "i-3c3b9b54": {
+        "Name": "identity-prod-prod-bigtent-0516",
+        "private_ip_address": "10.146.35.11"
     },
     "i-3d22a950": {
         "Name": "identity-prod-prod-metric-univ",
         "private_ip_address": "10.146.33.149"
     },
-    "i-423c3c21": {
-        "Name": "identity-prod-prod-bigtent-0515",
-        "private_ip_address": "10.146.35.183"
+    "i-4589712d": {
+        "Name": "identity-prod-prod-dbwrite-0516",
+        "private_ip_address": "10.146.37.152"
     },
-    "i-66b9cb0d": {
-        "Name": "identity-prod-prod-dbwrite-0515",
-        "private_ip_address": "10.146.35.223"
+    "i-4789712f": {
+        "Name": "identity-prod-prod-proxy-0516",
+        "private_ip_address": "10.146.37.177"
     },
-    "i-7e6f1f16": {
-        "Name": "identity-prod-prod-webhead-0515",
-        "private_ip_address": "10.146.37.148"
+    "i-5a1c6b3f": {
+        "Name": "identity-prod-prod-dbwrite-0516",
+        "private_ip_address": "10.146.35.154"
     },
-    "i-9b7d3af9": {
-        "Name": "identity-prod-prod-dbwrite-0515",
-        "private_ip_address": "10.146.37.172"
+    "i-6060560c": {
+        "Name": "identity-prod-prod-webhead-0516",
+        "private_ip_address": "10.146.33.239"
     },
-    "i-a117c2c1": {
-        "Name": "identity-prod-prod-webhead-0515",
-        "private_ip_address": "10.146.33.232"
+    "i-6260560e": {
+        "Name": "identity-prod-prod-keysign-0516",
+        "private_ip_address": "10.146.33.216"
     },
-    "i-a517c2c5": {
-        "Name": "identity-prod-prod-webhead-0515",
-        "private_ip_address": "10.146.33.231"
+    "i-6660560a": {
+        "Name": "identity-prod-prod-proxy-0516",
+        "private_ip_address": "10.146.33.82"
     },
-    "i-a717c2c7": {
-        "Name": "identity-prod-prod-webhead-0515",
-        "private_ip_address": "10.146.33.230"
+    "i-71897119": {
+        "Name": "identity-prod-prod-keysign-0516",
+        "private_ip_address": "10.146.37.49"
     },
-    "i-af17c2cf": {
-        "Name": "identity-prod-prod-bigtent-0515",
-        "private_ip_address": "10.146.33.132"
+    "i-8a89e6e1": {
+        "Name": "identity-prod-prod-dbwrite-0516",
+        "private_ip_address": "10.146.33.168"
     },
-    "i-b517c2d5": {
-        "Name": "identity-prod-prod-admin-0515",
-        "private_ip_address": "10.146.32.46"
-    },
-    "i-bb17c2db": {
-        "Name": "identity-prod-prod-graphite-0515",
-        "private_ip_address": "10.146.33.63"
-    },
-    "i-bdaa14df": {
-        "Name": "identity-prod-prod-keysign-0515",
-        "private_ip_address": "10.146.35.235"
+    "i-9c89e6f7": {
+        "Name": "identity-prod-prod-bigtent-0516",
+        "private_ip_address": "10.146.33.142"
     },
     "i-cb3509a9": {
         "Name": "identity-prod-prod-monitor-univ",
         "private_ip_address": "10.146.33.98"
     },
-    "i-cfdd71ad": {
-        "Name": "identity-prod-prod-bigtent-0515",
-        "private_ip_address": "10.146.37.18"
+    "i-d022bcbe": {
+        "Name": "identity-prod-prod-webhead-0516",
+        "private_ip_address": "10.146.37.44"
     },
     "i-d1baa3b9": {
         "Name": "identity-prod-prod-dbread-univ",
         "private_ip_address": "10.146.33.213"
     },
-    "i-d2c2bbb9": {
-        "Name": "identity-prod-prod-proxy-0515",
-        "private_ip_address": "10.146.33.181"
+    "i-d822bcb6": {
+        "Name": "identity-prod-prod-bigtent-0516",
+        "private_ip_address": "10.146.37.73"
     },
     "i-d9701db6": {
         "Name": "identity-prod-prod-dbread-univ",
         "private_ip_address": "10.146.37.43"
     },
-    "i-eae0b281": {
-        "Name": "identity-prod-prod-webhead-0515",
-        "private_ip_address": "10.146.35.43"
+    "i-dc22bcb2": {
+        "Name": "identity-prod-prod-webhead-0516",
+        "private_ip_address": "10.146.37.41"
     },
-    "i-ece0b287": {
-        "Name": "identity-prod-prod-webhead-0515",
-        "private_ip_address": "10.146.35.45"
-    },
-    "i-eee0b285": {
-        "Name": "identity-prod-prod-webhead-0515",
-        "private_ip_address": "10.146.35.44"
+    "i-de22bcb0": {
+        "Name": "identity-prod-prod-webhead-0516",
+        "private_ip_address": "10.146.37.42"
     },
     "i-f6f46e97": {
         "Name": "identity-prod-prod-db-univ",
@@ -1114,170 +1110,170 @@ instances
     }
 }
 bastion_ip
-"54.236.193.213"
+"54.236.108.115"
 load balancers
 {
-    "browserid-org-0515": {
-        "dns_name": "browserid-org-0515-357087723.us-east-1.elb.amazonaws.com",
+    "browserid-org-0516": {
+        "dns_name": "browserid-org-0516-1692745195.us-east-1.elb.amazonaws.com",
         "instances": [
             {
-                "Name": "identity-prod-prod-webhead-0515",
-                "id": "i-eee0b285",
-                "private_ip_address": "10.146.35.44"
+                "Name": "identity-prod-prod-webhead-0516",
+                "id": "i-2a605646",
+                "private_ip_address": "10.146.33.240"
             },
             {
-                "Name": "identity-prod-prod-webhead-0515",
-                "id": "i-326b1b5a",
-                "private_ip_address": "10.146.37.149"
-            },
-            {
-                "Name": "identity-prod-prod-webhead-0515",
-                "id": "i-7e6f1f16",
-                "private_ip_address": "10.146.37.148"
-            },
-            {
-                "Name": "identity-prod-prod-webhead-0515",
-                "id": "i-a117c2c1",
-                "private_ip_address": "10.146.33.232"
-            },
-            {
-                "Name": "identity-prod-prod-webhead-0515",
-                "id": "i-a517c2c5",
-                "private_ip_address": "10.146.33.231"
-            },
-            {
-                "Name": "identity-prod-prod-webhead-0515",
-                "id": "i-a717c2c7",
-                "private_ip_address": "10.146.33.230"
-            },
-            {
-                "Name": "identity-prod-prod-webhead-0515",
-                "id": "i-eae0b281",
-                "private_ip_address": "10.146.35.43"
-            },
-            {
-                "Name": "identity-prod-prod-webhead-0515",
-                "id": "i-ece0b287",
-                "private_ip_address": "10.146.35.45"
-            }
-        ]
-    },
-    "bt-login-persona-org-0515": {
-        "dns_name": "bt-login-persona-org-0515-352542296.us-east-1.elb.amazonaws.com",
-        "instances": [
-            {
-                "Name": "identity-prod-prod-bigtent-0515",
-                "id": "i-423c3c21",
+                "Name": "identity-prod-prod-webhead-0516",
+                "id": "i-243b9b4c",
                 "private_ip_address": "10.146.35.183"
             },
             {
-                "Name": "identity-prod-prod-bigtent-0515",
-                "id": "i-af17c2cf",
-                "private_ip_address": "10.146.33.132"
+                "Name": "identity-prod-prod-webhead-0516",
+                "id": "i-dc22bcb2",
+                "private_ip_address": "10.146.37.41"
             },
             {
-                "Name": "identity-prod-prod-bigtent-0515",
-                "id": "i-cfdd71ad",
-                "private_ip_address": "10.146.37.18"
+                "Name": "identity-prod-prod-webhead-0516",
+                "id": "i-de22bcb0",
+                "private_ip_address": "10.146.37.42"
+            },
+            {
+                "Name": "identity-prod-prod-webhead-0516",
+                "id": "i-203b9b48",
+                "private_ip_address": "10.146.35.184"
+            },
+            {
+                "Name": "identity-prod-prod-webhead-0516",
+                "id": "i-223b9b4a",
+                "private_ip_address": "10.146.35.182"
+            },
+            {
+                "Name": "identity-prod-prod-webhead-0516",
+                "id": "i-6060560c",
+                "private_ip_address": "10.146.33.239"
+            },
+            {
+                "Name": "identity-prod-prod-webhead-0516",
+                "id": "i-d022bcbe",
+                "private_ip_address": "10.146.37.44"
             }
         ]
     },
-    "dbwrite-0515": {
-        "dns_name": "internal-dbwrite-0515-648013043.us-east-1.elb.amazonaws.com",
+    "bt-login-persona-org-0516": {
+        "dns_name": "bt-login-persona-org-0516-453249760.us-east-1.elb.amazonaws.com",
         "instances": [
             {
-                "Name": "identity-prod-prod-dbwrite-0515",
-                "id": "i-9b7d3af9",
-                "private_ip_address": "10.146.37.172"
+                "Name": "identity-prod-prod-bigtent-0516",
+                "id": "i-d822bcb6",
+                "private_ip_address": "10.146.37.73"
             },
             {
-                "Name": "identity-prod-prod-dbwrite-0515",
-                "id": "i-2bf12846",
-                "private_ip_address": "10.146.33.66"
+                "Name": "identity-prod-prod-bigtent-0516",
+                "id": "i-3c3b9b54",
+                "private_ip_address": "10.146.35.11"
             },
             {
-                "Name": "identity-prod-prod-dbwrite-0515",
-                "id": "i-66b9cb0d",
-                "private_ip_address": "10.146.35.223"
+                "Name": "identity-prod-prod-bigtent-0516",
+                "id": "i-9c89e6f7",
+                "private_ip_address": "10.146.33.142"
             }
         ]
     },
-    "keysign-0515": {
-        "dns_name": "internal-keysign-0515-1405741575.us-east-1.elb.amazonaws.com",
+    "dbwrite-0516": {
+        "dns_name": "internal-dbwrite-0516-2141736540.us-east-1.elb.amazonaws.com",
         "instances": [
             {
-                "Name": "identity-prod-prod-keysign-0515",
-                "id": "i-346b1b5c",
-                "private_ip_address": "10.146.37.202"
+                "Name": "identity-prod-prod-dbwrite-0516",
+                "id": "i-4589712d",
+                "private_ip_address": "10.146.37.152"
             },
             {
-                "Name": "identity-prod-prod-keysign-0515",
-                "id": "i-bdaa14df",
-                "private_ip_address": "10.146.35.235"
+                "Name": "identity-prod-prod-dbwrite-0516",
+                "id": "i-5a1c6b3f",
+                "private_ip_address": "10.146.35.154"
+            },
+            {
+                "Name": "identity-prod-prod-dbwrite-0516",
+                "id": "i-8a89e6e1",
+                "private_ip_address": "10.146.33.168"
             }
         ]
     },
-    "persona-org-0515": {
-        "dns_name": "persona-org-0515-1738345988.us-east-1.elb.amazonaws.com",
+    "keysign-0516": {
+        "dns_name": "internal-keysign-0516-415930535.us-east-1.elb.amazonaws.com",
         "instances": [
             {
-                "Name": "identity-prod-prod-webhead-0515",
-                "id": "i-7e6f1f16",
-                "private_ip_address": "10.146.37.148"
+                "Name": "identity-prod-prod-keysign-0516",
+                "id": "i-71897119",
+                "private_ip_address": "10.146.37.49"
             },
             {
-                "Name": "identity-prod-prod-webhead-0515",
-                "id": "i-326b1b5a",
-                "private_ip_address": "10.146.37.149"
-            },
-            {
-                "Name": "identity-prod-prod-webhead-0515",
-                "id": "i-a117c2c1",
-                "private_ip_address": "10.146.33.232"
-            },
-            {
-                "Name": "identity-prod-prod-webhead-0515",
-                "id": "i-a517c2c5",
-                "private_ip_address": "10.146.33.231"
-            },
-            {
-                "Name": "identity-prod-prod-webhead-0515",
-                "id": "i-a717c2c7",
-                "private_ip_address": "10.146.33.230"
-            },
-            {
-                "Name": "identity-prod-prod-webhead-0515",
-                "id": "i-eae0b281",
-                "private_ip_address": "10.146.35.43"
-            },
-            {
-                "Name": "identity-prod-prod-webhead-0515",
-                "id": "i-ece0b287",
-                "private_ip_address": "10.146.35.45"
-            },
-            {
-                "Name": "identity-prod-prod-webhead-0515",
-                "id": "i-eee0b285",
-                "private_ip_address": "10.146.35.44"
+                "Name": "identity-prod-prod-keysign-0516",
+                "id": "i-6260560e",
+                "private_ip_address": "10.146.33.216"
             }
         ]
     },
-    "proxy-0515": {
-        "dns_name": "internal-proxy-0515-90767741.us-east-1.elb.amazonaws.com",
+    "persona-org-0516": {
+        "dns_name": "persona-org-0516-460952891.us-east-1.elb.amazonaws.com",
         "instances": [
             {
-                "Name": "identity-prod-prod-proxy-0515",
-                "id": "i-366b1b5e",
-                "private_ip_address": "10.146.37.209"
+                "Name": "identity-prod-prod-webhead-0516",
+                "id": "i-243b9b4c",
+                "private_ip_address": "10.146.35.183"
             },
             {
-                "Name": "identity-prod-prod-proxy-0515",
-                "id": "i-d2c2bbb9",
-                "private_ip_address": "10.146.33.181"
+                "Name": "identity-prod-prod-webhead-0516",
+                "id": "i-2a605646",
+                "private_ip_address": "10.146.33.240"
+            },
+            {
+                "Name": "identity-prod-prod-webhead-0516",
+                "id": "i-dc22bcb2",
+                "private_ip_address": "10.146.37.41"
+            },
+            {
+                "Name": "identity-prod-prod-webhead-0516",
+                "id": "i-de22bcb0",
+                "private_ip_address": "10.146.37.42"
+            },
+            {
+                "Name": "identity-prod-prod-webhead-0516",
+                "id": "i-203b9b48",
+                "private_ip_address": "10.146.35.184"
+            },
+            {
+                "Name": "identity-prod-prod-webhead-0516",
+                "id": "i-223b9b4a",
+                "private_ip_address": "10.146.35.182"
+            },
+            {
+                "Name": "identity-prod-prod-webhead-0516",
+                "id": "i-6060560c",
+                "private_ip_address": "10.146.33.239"
+            },
+            {
+                "Name": "identity-prod-prod-webhead-0516",
+                "id": "i-d022bcbe",
+                "private_ip_address": "10.146.37.44"
+            }
+        ]
+    },
+    "proxy-0516": {
+        "dns_name": "internal-proxy-0516-1415780826.us-east-1.elb.amazonaws.com",
+        "instances": [
+            {
+                "Name": "identity-prod-prod-proxy-0516",
+                "id": "i-6660560a",
+                "private_ip_address": "10.146.33.82"
+            },
+            {
+                "Name": "identity-prod-prod-proxy-0516",
+                "id": "i-4789712f",
+                "private_ip_address": "10.146.37.177"
             }
         ]
     }
 }
 instance_ip_list
-"10.146.37.202 10.146.35.45 10.146.33.232 10.146.37.43 10.146.33.98 10.146.35.235 10.146.37.148 10.146.33.63 10.146.33.213 10.146.37.18 10.146.37.172 10.146.35.183 10.146.33.66 10.146.33.149 10.146.33.181 10.146.35.44 10.146.33.231 10.146.33.132 10.146.35.223 10.146.37.149 10.146.37.209 10.146.33.230 10.146.35.43 10.146.32.46 10.146.35.96"
+"10.146.37.43 10.146.33.98 10.146.33.216 10.146.35.184 10.146.37.73 10.146.35.11 10.146.33.82 10.146.33.213 10.146.33.240 10.146.37.41 10.146.33.168 10.146.37.44 10.146.37.49 10.146.33.149 10.146.34.49 10.146.35.183 10.146.37.42 10.146.35.182 10.146.33.239 10.146.37.152 10.146.33.142 10.146.37.177 10.146.35.154 10.146.35.96"
 ```
