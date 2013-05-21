@@ -259,6 +259,134 @@ instance_ip_list
 "10.146.35.131 10.146.37.151 10.146.33.213 10.146.37.106 10.146.33.196 10.146.33.252 10.146.37.43 10.146.37.22 10.146.33.22 10.146.36.93 10.146.35.96 10.146.33.199"
 ```
 
+# Stack 0431 : Mini staging stack for graphite testing based on graphite-2 AMI
+```
+instances
+{
+    "i-5f8a616a": {
+        "Name": "identity-dev-stage-monitor-univ",
+        "private_ip_address": "10.148.25.150"
+    },
+    "i-6c12005e": {
+        "Name": "identity-dev-stage-db-univ",
+        "private_ip_address": "10.148.27.92"
+    },
+    "i-84048fb1": {
+        "Name": "identity-dev-stage-proxy-0431",
+        "private_ip_address": "10.148.25.77"
+    },
+    "i-8a048fbf": {
+        "Name": "identity-dev-stage-keysign-0431",
+        "private_ip_address": "10.148.29.117"
+    },
+    "i-96405da4": {
+        "Name": "identity-dev-stage-dbread-univ",
+        "private_ip_address": "10.148.25.68"
+    },
+    "i-9c048fa9": {
+        "Name": "identity-dev-stage-dbwrite-0431",
+        "private_ip_address": "10.148.27.69"
+    },
+    "i-e0415cd2": {
+        "Name": "identity-dev-stage-dbread-univ",
+        "private_ip_address": "10.148.29.40"
+    },
+    "i-e4048fd1": {
+        "Name": "identity-dev-stage-graphite-0431",
+        "private_ip_address": "10.148.29.78"
+    },
+    "i-f0048fc5": {
+        "Name": "identity-dev-stage-webhead-0431",
+        "private_ip_address": "10.148.25.85"
+    },
+    "i-f2048fc7": {
+        "Name": "identity-dev-stage-bigtent-0431",
+        "private_ip_address": "10.148.25.181"
+    },
+    "i-fe048fcb": {
+        "Name": "identity-dev-stage-admin-0431",
+        "private_ip_address": "10.148.24.4"
+    }
+}
+bastion_ip
+"54.244.34.138"
+load balancers
+{
+    "bt-login-anosrep-org-0431": {
+        "dns_name": "bt-login-anosrep-org-0431-482202914.us-west-2.elb.amazonaws.com",
+        "instances": [
+            {
+                "Name": "identity-dev-stage-bigtent-0431",
+                "id": "i-f2048fc7",
+                "private_ip_address": "10.148.25.181"
+            }
+        ]
+    },
+    "dbwrite-0431": {
+        "dns_name": "internal-dbwrite-0431-199682578.us-west-2.elb.amazonaws.com",
+        "instances": [
+            {
+                "Name": "identity-dev-stage-dbwrite-0431",
+                "id": "i-9c048fa9",
+                "private_ip_address": "10.148.27.69"
+            }
+        ]
+    },
+    "diresworb-org-0431": {
+        "dns_name": "diresworb-org-0431-2043410996.us-west-2.elb.amazonaws.com",
+        "instances": [
+            {
+                "Name": "identity-dev-stage-webhead-0431",
+                "id": "i-f0048fc5",
+                "private_ip_address": "10.148.25.85"
+            }
+        ]
+    },
+    "keysign-0431": {
+        "dns_name": "internal-keysign-0431-198469949.us-west-2.elb.amazonaws.com",
+        "instances": [
+            {
+                "Name": "identity-dev-stage-keysign-0431",
+                "id": "i-8a048fbf",
+                "private_ip_address": "10.148.29.117"
+            }
+        ]
+    },
+    "proxy-0431": {
+        "dns_name": "internal-proxy-0431-32555922.us-west-2.elb.amazonaws.com",
+        "instances": [
+            {
+                "Name": "identity-dev-stage-proxy-0431",
+                "id": "i-84048fb1",
+                "private_ip_address": "10.148.25.77"
+            }
+        ]
+    },
+    "w-anosrep-org-0431": {
+        "dns_name": "w-anosrep-org-0431-965041328.us-west-2.elb.amazonaws.com",
+        "instances": [
+            {
+                "Name": "identity-dev-stage-webhead-0431",
+                "id": "i-f0048fc5",
+                "private_ip_address": "10.148.25.85"
+            }
+        ]
+    },
+    "w-login-anosrep-org-0431": {
+        "dns_name": "w-login-anosrep-org-0431-289542187.us-west-2.elb.amazonaws.com",
+        "instances": [
+            {
+                "Name": "identity-dev-stage-webhead-0431",
+                "id": "i-f0048fc5",
+                "private_ip_address": "10.148.25.85"
+            }
+        ]
+    }
+}
+instance_ip_list
+"10.148.25.181 10.148.29.78 10.148.24.4 10.148.27.69 10.148.25.77 10.148.29.40 10.148.25.150 10.148.27.92 10.148.29.117 10.148.25.85 10.148.25.68"
+```
+
 # Stack 0430 : Mini staging stack for graphite testing
 ```
 instances
