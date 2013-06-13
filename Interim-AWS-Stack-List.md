@@ -1259,7 +1259,7 @@ instances
     }
 }
 bastion_ip
-"50.112.156.62"
+"54.218.30.203"
 load balancers
 {
     "browserid-org-0613": {
