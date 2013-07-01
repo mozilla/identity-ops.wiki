@@ -4,8 +4,12 @@ This page lists existing stacks in AWS and their ELB names. This is an interim w
 * staging : root@54.218.99.112
 * prod : root@admin.identity.us-west-2.prod.mozaws.net
 
-# Graphite
+# Monitoring
+## Performance
 * stage and prod : http://perf.identity.us-west-2.prod.mozaws.net/
+
+## Availability
+* prod : http://moniotr.identity.us-west-2.prod.mozaws.net/
 
 # Stack 0622 : Staging : bridge-gmail full stack
 ```
