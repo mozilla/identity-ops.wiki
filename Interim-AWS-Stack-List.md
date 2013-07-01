@@ -12,6 +12,7 @@ This page lists existing stacks in AWS and their ELB names. This is an interim w
 ## Availability
 * prod : http://monitor.identity.us-west-2.prod.mozaws.net/
 * prod : http://monitor.identity.us-east-1.prod.mozaws.net/
+* stage : http://monitor.identity.us-west-2.stage.mozaws.net/
 
 # Stack 0622 : Staging : bridge-gmail full stack
 ```
