@@ -1,8 +1,9 @@
 This page lists existing stacks in AWS and their ELB names. This is an interim workaround until we have Route53 autonaming setup.
 
 # Bastion hosts
-* staging : root@54.218.99.112
+* staging : root@admin.identity.us-west-2.stage.mozaws.net
 * prod : root@admin.identity.us-west-2.prod.mozaws.net
+* prod : root@admin.identity.us-east-1.prod.mozaws.net
 
 # Monitoring
 ## Performance
