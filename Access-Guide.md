@@ -1,5 +1,6 @@
 * [SSHing into hosts](Access Guide#sshing-into-hosts)
 * [Monitoring](Access Guide#monitoring)
+* [Determining which stack is live](Access Guide#determining-which-stack-is-live)
 
 # SSHing into hosts
 ## Bastion hosts
