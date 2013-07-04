@@ -1,3 +1,6 @@
+* [SSHing into hosts](Access Guide#sshing-into-hosts)
+* [Monitoring](Access Guide#monitoring)
+
 # SSHing into hosts
 ## Bastion hosts
 Hosts are accessed by first sshing to a [bastion host](http://en.wikipedia.org/wiki/Bastion_host) and then sshing to the target machine from the bastion host. The recommended way to accomplish this is to use [ssh-agent](http://en.wikipedia.org/wiki/Ssh-agent) combined with ssh's authentication agent forwarding. Many unix flavored operating systems have ssh-agent functionality built in. If yours does not you'll want to load your private key into ssh-agent manually ( http://kb.iu.edu/data/aeww.html )
