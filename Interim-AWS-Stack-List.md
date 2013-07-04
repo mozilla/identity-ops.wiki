@@ -1,18 +1,6 @@
 This page lists existing stacks in AWS and their ELB names. This is an interim workaround until we have Route53 autonaming setup.
 
-# Bastion hosts
-* staging : root@admin.identity.us-west-2.stage.mozaws.net
-* prod : root@admin.identity.us-west-2.prod.mozaws.net
-* prod : root@admin.identity.us-east-1.prod.mozaws.net
-
-# Monitoring
-## Performance
-* stage and prod : http://perf.identity.us-west-2.prod.mozaws.net/
-
-## Availability
-* prod : http://monitor.identity.us-west-2.prod.mozaws.net/
-* prod : http://monitor.identity.us-east-1.prod.mozaws.net/
-* stage : http://monitor.identity.us-west-2.stage.mozaws.net/
+All details about accessing hosts and about monitoring can be found in the [[Access Guide]]
 
 # Stack 0622 : Staging : bridge-gmail full stack
 ```
