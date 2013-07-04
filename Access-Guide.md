@@ -38,3 +38,21 @@ You can examine the cookbook on the host or in github : https://github.com/mozil
 The provisioning steps for a cookbook are contained in its default recipe. For a webhead this would be in `/root/identity-ops/chef/cookbooks/persona-webhead/recipes/default.rb`
 
 In this recipe you'll see resources defined as well as other recipes included. In the [persona-webhead coobook's default recipe](https://github.com/mozilla/identity-ops/blob/master/chef/cookbooks/persona-webhead/recipes/default.rb) you can see that a few other recipes are included with statements like `include_recipe "persona-common::default"`. You'll also see resources defined like `package` which install a package, or `file` which create a file on disk.
+
+# Monitoring
+## Availability Monitoring
+To view the [Opsview](http://www.opsview.com/) web UI for an environment, browse to
+* staging : https://monitor.identity.us-west-2.stage.mozaws.net/
+* production us-west-2 : https://monitor.identity.us-west-2.prod.mozaws.net/
+* production us-east-1 : https://monitor.identity.us-east-1.prod.mozaws.net/
+
+Log in with Persona. If you're not granted access it's probably because you're not on the [approved list of users](https://github.com/mozilla/identity-ops/blob/master/chef/cookbooks/identity-gateway/files/default/var/www/mod_browserid_users). Open a Github issue to request access.
+
+Once you're at the Opsview login screen, log in with the read only `identity` user with a password of `identity`.
+
+## Performance Monitoring
+To view the [Graphite](http://graphite.wikidot.com/) performance monitoring web UI browse to
+* staging and production us-west-2 : https://perf.identity.us-west-2.prod.mozaws.net/
+* production us-east-1 : https://perf.identity.us-east-1.prod.mozaws.net/
+
+Here you can drill into the stack you're looking for in the "Tree" pane.
