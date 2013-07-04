@@ -27,3 +27,14 @@ To query the version of browserid on each host run
 ```for host in `get_hosts 0703 webhead`; do ssh $host "rpm -q browserid-server"; done```
 
 To get a list of existing stacks run `get_hosts` or `get_hosts -o table`
+
+## Determining configuration
+To find out how a given instance is configured look at the node attributes for the instance in `/etc/chef/node.json`. In the node json file you'll see all the node's custom attributes as well as the `run_list`. The `run_list` lists the cookbooks that the node runs when provisioning itself. Our cookbooks can be found in `/root/identity-ops/chef/cookbooks` and third-party cookbooks are in `/var/chef/cookbooks`.
+
+For example, if the `run_list` in the `node.json` file shows `"run_list": [ "recipe[persona-webhead]" ]`, then the associated cookbook can be found at `/root/identity-ops/chef/cookbooks/persona-webhead`.
+
+You can examine the cookbook on the host or in github : https://github.com/mozilla/identity-ops/tree/master/chef/cookbooks
+
+The provisioning steps for a cookbook are contained in its default recipe. For a webhead this would be in `/root/identity-ops/chef/cookbooks/persona-webhead/recipes/default.rb`
+
+In this recipe you'll see resources defined as well as other recipes included. In the [persona-webhead coobook's default recipe](https://github.com/mozilla/identity-ops/blob/master/chef/cookbooks/persona-webhead/recipes/default.rb) you can see that a few other recipes are included with statements like `include_recipe "persona-common::default"`. You'll also see resources defined like `package` which installs a package, or `file` which creates a file on disk.
