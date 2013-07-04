@@ -56,3 +56,7 @@ To view the [Graphite](http://graphite.wikidot.com/) performance monitoring web 
 * production us-east-1 : https://perf.identity.us-east-1.prod.mozaws.net/
 
 Here you can drill into the stack you're looking for in the "Tree" pane.
+
+[[graphite_tree.png]]
+
+For example to see performance graphs of the frontend load balancer for persona in stack 0703 go to `Graphite/aws/elb/0730/persona-org`
