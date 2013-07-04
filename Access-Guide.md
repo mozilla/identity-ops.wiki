@@ -29,6 +29,10 @@ To query the version of browserid on each host run
 
 ```for host in `get_hosts 0703 webhead`; do ssh $host "rpm -q browserid-server"; done```
 
+Or to, in parallel, get the uptime of each webhead
+
+```pssh --host "`get_hosts 0703 webhead`" --inline "uptime"```
+
 To get a list of existing stacks run `get_hosts` or `get_hosts -o table`
 
 ## Determining configuration
