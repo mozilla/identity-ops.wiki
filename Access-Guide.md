@@ -72,7 +72,7 @@ For example to see performance graphs of the frontend load balancer for persona 
 # Determining which stack is live
 The easiest way to find out what stack is currently receiving traffic is to resolve the DNS name for the site you're wondering about. For example to determine the stack running in production, you could 
 
-`dig login.presona.org`
+`dig login.persona.org`
 
 which would show you the CNAME. If the CNAME was `persona-org-0625-599714699.us-west-2.elb.amazonaws.com.` then the stack would be `0625`. You can simplify the output with 
 
