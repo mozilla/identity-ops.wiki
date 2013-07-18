@@ -1235,3 +1235,576 @@ load balancers
 instance_ip_list
 "10.148.27.25 10.148.29.220 10.148.29.40 10.148.29.205 10.148.25.161 10.148.25.246 10.148.25.205 10.148.27.233 10.148.29.69 10.148.27.11 10.148.29.183 10.148.29.146 10.148.27.178 10.148.29.68 10.148.29.67 10.148.26.59 10.148.27.111 10.148.25.204 10.148.27.113 10.148.25.68 10.148.27.112 10.148.25.150 10.148.25.8 10.148.26.71 10.148.27.87"
 ```
+
+# Stack 0718 : Production : us-west-2
+train-2013.07.03
+https://bugzilla.mozilla.org/show_bug.cgi?id=895112
+```
+instances
+{
+    "i-0e3ff43b": {
+        "Name": "identity-prod-prod-metric-univ",
+        "private_ip_address": "10.148.33.163"
+    },
+    "i-1677d723": {
+        "Name": "identity-prod-prod-rootzone-univ",
+        "private_ip_address": "10.148.32.223"
+    },
+    "i-3a21260f": {
+        "Name": "identity-prod-prod-graphite-univ",
+        "private_ip_address": "10.148.34.50"
+    },
+    "i-3ae46d0f": {
+        "Name": "identity-prod-prod-dbread-univ",
+        "private_ip_address": "10.148.37.93"
+    },
+    "i-3e0b1b0b": {
+        "Name": "identity-prod-prod-admin-univ",
+        "private_ip_address": "10.148.34.137"
+    },
+    "i-40860977": {
+        "Name": "identity-prod-prod-keysign-0718",
+        "private_ip_address": "10.148.35.5"
+    },
+    "i-42e95977": {
+        "Name": "identity-prod-prod-monitor-univ",
+        "private_ip_address": "10.148.33.101"
+    },
+    "i-5ae76e6f": {
+        "Name": "identity-prod-prod-dbread-univ",
+        "private_ip_address": "10.148.35.87"
+    },
+    "i-5c86096b": {
+        "Name": "identity-prod-prod-keysign-0718",
+        "private_ip_address": "10.148.37.37"
+    },
+    "i-60860957": {
+        "Name": "identity-prod-prod-webhead-0718",
+        "private_ip_address": "10.148.33.63"
+    },
+    "i-62860955": {
+        "Name": "identity-prod-prod-webhead-0718",
+        "private_ip_address": "10.148.33.62"
+    },
+    "i-64860953": {
+        "Name": "identity-prod-prod-bigtent-0718",
+        "private_ip_address": "10.148.35.235"
+    },
+    "i-6886095f": {
+        "Name": "identity-prod-prod-bigtent-0718",
+        "private_ip_address": "10.148.33.219"
+    },
+    "i-6e860959": {
+        "Name": "identity-prod-prod-webhead-0718",
+        "private_ip_address": "10.148.33.64"
+    },
+    "i-72860945": {
+        "Name": "identity-prod-prod-webhead-0718",
+        "private_ip_address": "10.148.37.91"
+    },
+    "i-74860943": {
+        "Name": "identity-prod-prod-webhead-0718",
+        "private_ip_address": "10.148.37.92"
+    },
+    "i-76860941": {
+        "Name": "identity-prod-prod-webhead-0718",
+        "private_ip_address": "10.148.37.94"
+    },
+    "i-7a86094d": {
+        "Name": "identity-prod-prod-bigtent-0718",
+        "private_ip_address": "10.148.37.68"
+    },
+    "i-7c86094b": {
+        "Name": "identity-prod-prod-webhead-0718",
+        "private_ip_address": "10.148.35.111"
+    },
+    "i-7e860949": {
+        "Name": "identity-prod-prod-webhead-0718",
+        "private_ip_address": "10.148.35.112"
+    },
+    "i-908609a7": {
+        "Name": "identity-prod-prod-bridge-gmail-0718",
+        "private_ip_address": "10.148.33.29"
+    },
+    "i-928609a5": {
+        "Name": "identity-prod-prod-proxy-0718",
+        "private_ip_address": "10.148.33.249"
+    },
+    "i-a886099f": {
+        "Name": "identity-prod-prod-bridge-gmail-0718",
+        "private_ip_address": "10.148.35.83"
+    },
+    "i-ac86099b": {
+        "Name": "identity-prod-prod-proxy-0718",
+        "private_ip_address": "10.148.35.227"
+    },
+    "i-ae860999": {
+        "Name": "identity-prod-prod-bridge-gmail-0718",
+        "private_ip_address": "10.148.37.46"
+    },
+    "i-b0860987": {
+        "Name": "identity-prod-prod-dbwrite-0718",
+        "private_ip_address": "10.148.35.145"
+    },
+    "i-b4860983": {
+        "Name": "identity-prod-prod-dbwrite-0718",
+        "private_ip_address": "10.148.37.100"
+    },
+    "i-be860989": {
+        "Name": "identity-prod-prod-dbwrite-0718",
+        "private_ip_address": "10.148.33.96"
+    },
+    "i-e24d50d0": {
+        "Name": "identity-prod-prod-db-univ",
+        "private_ip_address": "10.148.33.176"
+    }
+}
+load balancers
+{
+    "browserid-org-0718": {
+        "dns_name": "browserid-org-0718-775306532.us-west-2.elb.amazonaws.com",
+        "instances": [
+            {
+                "Name": "identity-prod-prod-webhead-0718",
+                "id": "i-60860957",
+                "private_ip_address": "10.148.33.63"
+            },
+            {
+                "Name": "identity-prod-prod-webhead-0718",
+                "id": "i-62860955",
+                "private_ip_address": "10.148.33.62"
+            },
+            {
+                "Name": "identity-prod-prod-webhead-0718",
+                "id": "i-6e860959",
+                "private_ip_address": "10.148.33.64"
+            },
+            {
+                "Name": "identity-prod-prod-webhead-0718",
+                "id": "i-72860945",
+                "private_ip_address": "10.148.37.91"
+            },
+            {
+                "Name": "identity-prod-prod-webhead-0718",
+                "id": "i-74860943",
+                "private_ip_address": "10.148.37.92"
+            },
+            {
+                "Name": "identity-prod-prod-webhead-0718",
+                "id": "i-76860941",
+                "private_ip_address": "10.148.37.94"
+            },
+            {
+                "Name": "identity-prod-prod-webhead-0718",
+                "id": "i-7c86094b",
+                "private_ip_address": "10.148.35.111"
+            },
+            {
+                "Name": "identity-prod-prod-webhead-0718",
+                "id": "i-7e860949",
+                "private_ip_address": "10.148.35.112"
+            }
+        ]
+    },
+    "bt-login-persona-org-0718": {
+        "dns_name": "bt-login-persona-org-0718-1923752644.us-west-2.elb.amazonaws.com",
+        "instances": [
+            {
+                "Name": "identity-prod-prod-bigtent-0718",
+                "id": "i-7a86094d",
+                "private_ip_address": "10.148.37.68"
+            },
+            {
+                "Name": "identity-prod-prod-bigtent-0718",
+                "id": "i-64860953",
+                "private_ip_address": "10.148.35.235"
+            },
+            {
+                "Name": "identity-prod-prod-bigtent-0718",
+                "id": "i-6886095f",
+                "private_ip_address": "10.148.33.219"
+            }
+        ]
+    },
+    "dbwrite-0718": {
+        "dns_name": "internal-dbwrite-0718-2030116376.us-west-2.elb.amazonaws.com",
+        "instances": [
+            {
+                "Name": "identity-prod-prod-dbwrite-0718",
+                "id": "i-b0860987",
+                "private_ip_address": "10.148.35.145"
+            },
+            {
+                "Name": "identity-prod-prod-dbwrite-0718",
+                "id": "i-b4860983",
+                "private_ip_address": "10.148.37.100"
+            },
+            {
+                "Name": "identity-prod-prod-dbwrite-0718",
+                "id": "i-be860989",
+                "private_ip_address": "10.148.33.96"
+            }
+        ]
+    },
+    "gmail-login-persona-org-0718": {
+        "dns_name": "gmail-login-persona-org-0718-1251182571.us-west-2.elb.amazonaws.com",
+        "instances": [
+            {
+                "Name": "identity-prod-prod-bridge-gmail-0718",
+                "id": "i-a886099f",
+                "private_ip_address": "10.148.35.83"
+            },
+            {
+                "Name": "identity-prod-prod-bridge-gmail-0718",
+                "id": "i-ae860999",
+                "private_ip_address": "10.148.37.46"
+            },
+            {
+                "Name": "identity-prod-prod-bridge-gmail-0718",
+                "id": "i-908609a7",
+                "private_ip_address": "10.148.33.29"
+            }
+        ]
+    },
+    "keysign-0718": {
+        "dns_name": "internal-keysign-0718-58279500.us-west-2.elb.amazonaws.com",
+        "instances": [
+            {
+                "Name": "identity-prod-prod-keysign-0718",
+                "id": "i-40860977",
+                "private_ip_address": "10.148.35.5"
+            },
+            {
+                "Name": "identity-prod-prod-keysign-0718",
+                "id": "i-5c86096b",
+                "private_ip_address": "10.148.37.37"
+            }
+        ]
+    },
+    "persona-org-0718": {
+        "dns_name": "persona-org-0718-928660508.us-west-2.elb.amazonaws.com",
+        "instances": [
+            {
+                "Name": "identity-prod-prod-webhead-0718",
+                "id": "i-60860957",
+                "private_ip_address": "10.148.33.63"
+            },
+            {
+                "Name": "identity-prod-prod-webhead-0718",
+                "id": "i-62860955",
+                "private_ip_address": "10.148.33.62"
+            },
+            {
+                "Name": "identity-prod-prod-webhead-0718",
+                "id": "i-6e860959",
+                "private_ip_address": "10.148.33.64"
+            },
+            {
+                "Name": "identity-prod-prod-webhead-0718",
+                "id": "i-72860945",
+                "private_ip_address": "10.148.37.91"
+            },
+            {
+                "Name": "identity-prod-prod-webhead-0718",
+                "id": "i-74860943",
+                "private_ip_address": "10.148.37.92"
+            },
+            {
+                "Name": "identity-prod-prod-webhead-0718",
+                "id": "i-76860941",
+                "private_ip_address": "10.148.37.94"
+            },
+            {
+                "Name": "identity-prod-prod-webhead-0718",
+                "id": "i-7c86094b",
+                "private_ip_address": "10.148.35.111"
+            },
+            {
+                "Name": "identity-prod-prod-webhead-0718",
+                "id": "i-7e860949",
+                "private_ip_address": "10.148.35.112"
+            }
+        ]
+    },
+    "proxy-0718": {
+        "dns_name": "internal-proxy-0718-1208485420.us-west-2.elb.amazonaws.com",
+        "instances": [
+            {
+                "Name": "identity-prod-prod-proxy-0718",
+                "id": "i-ac86099b",
+                "private_ip_address": "10.148.35.227"
+            },
+            {
+                "Name": "identity-prod-prod-proxy-0718",
+                "id": "i-928609a5",
+                "private_ip_address": "10.148.33.249"
+            }
+        ]
+    }
+}
+instance_ip_list
+"10.148.37.91 10.148.33.176 10.148.37.100 10.148.37.93 10.148.33.29 10.148.34.137 10.148.33.249 10.148.35.235 10.148.37.46 10.148.35.227 10.148.33.163 10.148.33.62 10.148.35.87 10.148.33.101 10.148.37.92 10.148.35.145 10.148.35.111 10.148.35.83 10.148.33.64 10.148.33.63 10.148.37.68 10.148.34.50 10.148.35.5 10.148.33.219 10.148.33.96 10.148.32.223 10.148.37.94 10.148.37.37 10.148.35.112"
+```
+
+# Stack 0718 : Production : us-east-1
+train-2013.07.03
+https://bugzilla.mozilla.org/show_bug.cgi?id=895112
+```
+instances
+{
+    "i-1d7c7770": {
+        "Name": "identity-prod-prod-bigtent-0718",
+        "private_ip_address": "10.146.35.101"
+    },
+    "i-272b204a": {
+        "Name": "identity-prod-prod-bridge-gmail-0718",
+        "private_ip_address": "10.146.35.116"
+    },
+    "i-312b205c": {
+        "Name": "identity-prod-prod-webhead-0718",
+        "private_ip_address": "10.146.35.199"
+    },
+    "i-332b205e": {
+        "Name": "identity-prod-prod-webhead-0718",
+        "private_ip_address": "10.146.35.197"
+    },
+    "i-3d22a950": {
+        "Name": "identity-prod-prod-metric-univ",
+        "private_ip_address": "10.146.33.149"
+    },
+    "i-55f36d3a": {
+        "Name": "identity-prod-prod-bridge-gmail-0718",
+        "private_ip_address": "10.146.37.6"
+    },
+    "i-74926d1e": {
+        "Name": "identity-prod-prod-graphite-univ",
+        "private_ip_address": "10.146.32.93"
+    },
+    "i-949ce0fa": {
+        "Name": "identity-prod-prod-keysign-0718",
+        "private_ip_address": "10.146.33.42"
+    },
+    "i-9eceedf2": {
+        "Name": "identity-prod-prod-admin-univ",
+        "private_ip_address": "10.146.32.116"
+    },
+    "i-a1b7a6ce": {
+        "Name": "identity-prod-prod-webhead-0718",
+        "private_ip_address": "10.146.37.171"
+    },
+    "i-a3b7a6cc": {
+        "Name": "identity-prod-prod-webhead-0718",
+        "private_ip_address": "10.146.37.170"
+    },
+    "i-b0b5f0da": {
+        "Name": "identity-prod-prod-bridge-gmail-0718",
+        "private_ip_address": "10.146.33.183"
+    },
+    "i-b60827d8": {
+        "Name": "identity-prod-prod-bigtent-0718",
+        "private_ip_address": "10.146.37.60"
+    },
+    "i-b7141fda": {
+        "Name": "identity-prod-prod-webhead-0718",
+        "private_ip_address": "10.146.35.198"
+    },
+    "i-bd141fd0": {
+        "Name": "identity-prod-prod-keysign-0718",
+        "private_ip_address": "10.146.35.173"
+    },
+    "i-cb3509a9": {
+        "Name": "identity-prod-prod-monitor-univ",
+        "private_ip_address": "10.146.33.98"
+    },
+    "i-d1baa3b9": {
+        "Name": "identity-prod-prod-dbread-univ",
+        "private_ip_address": "10.146.33.213"
+    },
+    "i-d30fe2bc": {
+        "Name": "identity-prod-prod-rootzone-univ",
+        "private_ip_address": "10.146.32.223"
+    },
+    "i-d9701db6": {
+        "Name": "identity-prod-prod-dbread-univ",
+        "private_ip_address": "10.146.37.43"
+    },
+    "i-e0b1d885": {
+        "Name": "identity-prod-prod-webhead-0718",
+        "private_ip_address": "10.146.33.65"
+    },
+    "i-e2b1d887": {
+        "Name": "identity-prod-prod-webhead-0718",
+        "private_ip_address": "10.146.33.64"
+    },
+    "i-f2b1d897": {
+        "Name": "identity-prod-prod-bigtent-0718",
+        "private_ip_address": "10.146.33.100"
+    },
+    "i-f6f46e97": {
+        "Name": "identity-prod-prod-db-univ",
+        "private_ip_address": "10.146.35.96"
+    },
+    "i-fcb1d899": {
+        "Name": "identity-prod-prod-webhead-0718",
+        "private_ip_address": "10.146.33.66"
+    }
+}
+load balancers
+{
+    "browserid-org-0718": {
+        "dns_name": "browserid-org-0718-1324102690.us-east-1.elb.amazonaws.com",
+        "instances": [
+            {
+                "Name": "identity-prod-prod-webhead-0718",
+                "id": "i-312b205c",
+                "private_ip_address": "10.146.35.199"
+            },
+            {
+                "Name": "identity-prod-prod-webhead-0718",
+                "id": "i-332b205e",
+                "private_ip_address": "10.146.35.197"
+            },
+            {
+                "Name": "identity-prod-prod-webhead-0718",
+                "id": "i-a1b7a6ce",
+                "private_ip_address": "10.146.37.171"
+            },
+            {
+                "Name": "identity-prod-prod-webhead-0718",
+                "id": "i-a3b7a6cc",
+                "private_ip_address": "10.146.37.170"
+            },
+            {
+                "Name": "identity-prod-prod-webhead-0718",
+                "id": "i-b7141fda",
+                "private_ip_address": "10.146.35.198"
+            },
+            {
+                "Name": "identity-prod-prod-webhead-0718",
+                "id": "i-e0b1d885",
+                "private_ip_address": "10.146.33.65"
+            },
+            {
+                "Name": "identity-prod-prod-webhead-0718",
+                "id": "i-e2b1d887",
+                "private_ip_address": "10.146.33.64"
+            },
+            {
+                "Name": "identity-prod-prod-webhead-0718",
+                "id": "i-fcb1d899",
+                "private_ip_address": "10.146.33.66"
+            }
+        ]
+    },
+    "bt-login-persona-org-0718": {
+        "dns_name": "bt-login-persona-org-0718-2144665358.us-east-1.elb.amazonaws.com",
+        "instances": [
+            {
+                "Name": "identity-prod-prod-bigtent-0718",
+                "id": "i-1d7c7770",
+                "private_ip_address": "10.146.35.101"
+            },
+            {
+                "Name": "identity-prod-prod-bigtent-0718",
+                "id": "i-b60827d8",
+                "private_ip_address": "10.146.37.60"
+            },
+            {
+                "Name": "identity-prod-prod-bigtent-0718",
+                "id": "i-f2b1d897",
+                "private_ip_address": "10.146.33.100"
+            }
+        ]
+    },
+    "dbwrite-0718": {
+        "dns_name": "internal-dbwrite-0718-973842073.us-east-1.elb.amazonaws.com",
+        "instances": []
+    },
+    "gmail-login-persona-org-0718": {
+        "dns_name": "gmail-login-persona-org-0718-313986882.us-east-1.elb.amazonaws.com",
+        "instances": [
+            {
+                "Name": "identity-prod-prod-bridge-gmail-0718",
+                "id": "i-272b204a",
+                "private_ip_address": "10.146.35.116"
+            },
+            {
+                "Name": "identity-prod-prod-bridge-gmail-0718",
+                "id": "i-55f36d3a",
+                "private_ip_address": "10.146.37.6"
+            },
+            {
+                "Name": "identity-prod-prod-bridge-gmail-0718",
+                "id": "i-b0b5f0da",
+                "private_ip_address": "10.146.33.183"
+            }
+        ]
+    },
+    "keysign-0718": {
+        "dns_name": "internal-keysign-0718-993994924.us-east-1.elb.amazonaws.com",
+        "instances": [
+            {
+                "Name": "identity-prod-prod-keysign-0718",
+                "id": "i-949ce0fa",
+                "private_ip_address": "10.146.33.42"
+            },
+            {
+                "Name": "identity-prod-prod-keysign-0718",
+                "id": "i-bd141fd0",
+                "private_ip_address": "10.146.35.173"
+            }
+        ]
+    },
+    "persona-org-0718": {
+        "dns_name": "persona-org-0718-1838617964.us-east-1.elb.amazonaws.com",
+        "instances": [
+            {
+                "Name": "identity-prod-prod-webhead-0718",
+                "id": "i-312b205c",
+                "private_ip_address": "10.146.35.199"
+            },
+            {
+                "Name": "identity-prod-prod-webhead-0718",
+                "id": "i-332b205e",
+                "private_ip_address": "10.146.35.197"
+            },
+            {
+                "Name": "identity-prod-prod-webhead-0718",
+                "id": "i-a1b7a6ce",
+                "private_ip_address": "10.146.37.171"
+            },
+            {
+                "Name": "identity-prod-prod-webhead-0718",
+                "id": "i-a3b7a6cc",
+                "private_ip_address": "10.146.37.170"
+            },
+            {
+                "Name": "identity-prod-prod-webhead-0718",
+                "id": "i-b7141fda",
+                "private_ip_address": "10.146.35.198"
+            },
+            {
+                "Name": "identity-prod-prod-webhead-0718",
+                "id": "i-e0b1d885",
+                "private_ip_address": "10.146.33.65"
+            },
+            {
+                "Name": "identity-prod-prod-webhead-0718",
+                "id": "i-e2b1d887",
+                "private_ip_address": "10.146.33.64"
+            },
+            {
+                "Name": "identity-prod-prod-webhead-0718",
+                "id": "i-fcb1d899",
+                "private_ip_address": "10.146.33.66"
+            }
+        ]
+    },
+    "proxy-0718": {
+        "dns_name": "internal-proxy-0718-1960944179.us-east-1.elb.amazonaws.com",
+        "instances": []
+    }
+}
+instance_ip_list
+"10.146.32.223 10.146.33.100 10.146.32.93 10.146.33.183 10.146.33.98 10.146.35.197 10.146.33.213 10.146.35.101 10.146.33.65 10.146.37.171 10.146.33.66 10.146.32.116 10.146.37.170 10.146.33.149 10.146.33.64 10.146.33.42 10.146.35.173 10.146.35.198 10.146.37.60 10.146.37.43 10.146.37.6 10.146.35.199 10.146.35.116 10.146.35.96"
+```
