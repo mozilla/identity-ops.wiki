@@ -3,6 +3,7 @@ This page lists existing stacks in AWS and their ELB names. This is an interim w
 All details about accessing hosts and about monitoring can be found in the [[Access Guide]]
 
 # Stack 0710 : Production : us-west-2
+bridge yahoo
 ```
 {
     "i-0e3ff43b": {
@@ -292,6 +293,7 @@ instance_ip_list
 ```
 
 # Stack 0710 : Production : us-east-1
+bridge yahoo
 ```
 instances
 {
