@@ -2087,3 +2087,316 @@ load balancers
 instance_ip_list
 "10.146.37.107 10.146.33.8 10.146.35.192 10.146.32.223 10.146.37.43 10.146.32.93 10.146.33.98 10.146.35.90 10.146.35.194 10.146.37.211 10.146.33.213 10.146.33.141 10.146.33.42 10.146.33.186 10.146.35.65 10.146.33.43 10.146.37.32 10.146.35.193 10.146.33.252 10.146.33.183 10.146.32.116 10.146.33.149 10.146.35.129 10.146.35.17 10.146.37.33 10.146.37.8 10.146.37.31 10.146.37.191 10.146.37.9 10.146.35.96"
 ```
+
+# Stack 0727 : us-west-2 : stage
+```
+instances
+{
+    "i-18eee22d": {
+        "Name": "identity-dev-stage-db-univ",
+        "private_ip_address": "10.148.27.178"
+    },
+    "i-2e323e1b": {
+        "Name": "identity-dev-stage-graphite-univ",
+        "private_ip_address": "10.148.26.71"
+    },
+    "i-40791c77": {
+        "Name": "identity-dev-stage-webhead-0727",
+        "private_ip_address": "10.148.25.19"
+    },
+    "i-42791c75": {
+        "Name": "identity-dev-stage-bigtent-0727",
+        "private_ip_address": "10.148.29.5"
+    },
+    "i-44791c73": {
+        "Name": "identity-dev-stage-webhead-0727",
+        "private_ip_address": "10.148.25.17"
+    },
+    "i-46791c71": {
+        "Name": "identity-dev-stage-webhead-0727",
+        "private_ip_address": "10.148.27.196"
+    },
+    "i-48791c7f": {
+        "Name": "identity-dev-stage-bridge-gmail-0727",
+        "private_ip_address": "10.148.29.198"
+    },
+    "i-4a791c7d": {
+        "Name": "identity-dev-stage-bigtent-0727",
+        "private_ip_address": "10.148.25.210"
+    },
+    "i-4c791c7b": {
+        "Name": "identity-dev-stage-bigtent-0727",
+        "private_ip_address": "10.148.27.57"
+    },
+    "i-4e791c79": {
+        "Name": "identity-dev-stage-webhead-0727",
+        "private_ip_address": "10.148.25.18"
+    },
+    "i-58791c6f": {
+        "Name": "identity-dev-stage-webhead-0727",
+        "private_ip_address": "10.148.27.197"
+    },
+    "i-5a791c6d": {
+        "Name": "identity-dev-stage-webhead-0727",
+        "private_ip_address": "10.148.29.99"
+    },
+    "i-5c791c6b": {
+        "Name": "identity-dev-stage-webhead-0727",
+        "private_ip_address": "10.148.29.101"
+    },
+    "i-5e791c69": {
+        "Name": "identity-dev-stage-webhead-0727",
+        "private_ip_address": "10.148.29.100"
+    },
+    "i-5f8a616a": {
+        "Name": "identity-dev-stage-monitor-univ",
+        "private_ip_address": "10.148.25.150"
+    },
+    "i-96405da4": {
+        "Name": "identity-dev-stage-dbread-univ",
+        "private_ip_address": "10.148.25.68"
+    },
+    "i-ac0a1a99": {
+        "Name": "identity-dev-stage-admin-univ",
+        "private_ip_address": "10.148.26.59"
+    },
+    "i-b2791c85": {
+        "Name": "identity-dev-stage-keysign-0727",
+        "private_ip_address": "10.148.27.152"
+    },
+    "i-b4791c83": {
+        "Name": "identity-dev-stage-bridge-gmail-0727",
+        "private_ip_address": "10.148.27.32"
+    },
+    "i-b6791c81": {
+        "Name": "identity-dev-stage-keysign-0727",
+        "private_ip_address": "10.148.29.127"
+    },
+    "i-ba791c8d": {
+        "Name": "identity-dev-stage-dbwrite-0727",
+        "private_ip_address": "10.148.25.241"
+    },
+    "i-bc791c8b": {
+        "Name": "identity-dev-stage-dbwrite-0727",
+        "private_ip_address": "10.148.27.216"
+    },
+    "i-be791c89": {
+        "Name": "identity-dev-stage-dbwrite-0727",
+        "private_ip_address": "10.148.29.32"
+    },
+    "i-e0415cd2": {
+        "Name": "identity-dev-stage-dbread-univ",
+        "private_ip_address": "10.148.29.40"
+    }
+}
+load balancers
+{
+    "bt-login-anosrep-org-0727": {
+        "dns_name": "bt-login-anosrep-org-0727-2064374433.us-west-2.elb.amazonaws.com",
+        "instances": [
+            {
+                "Name": "identity-dev-stage-bigtent-0727",
+                "id": "i-42791c75",
+                "private_ip_address": "10.148.29.5"
+            },
+            {
+                "Name": "identity-dev-stage-bigtent-0727",
+                "id": "i-4a791c7d",
+                "private_ip_address": "10.148.25.210"
+            },
+            {
+                "Name": "identity-dev-stage-bigtent-0727",
+                "id": "i-4c791c7b",
+                "private_ip_address": "10.148.27.57"
+            }
+        ]
+    },
+    "dbwrite-0727": {
+        "dns_name": "internal-dbwrite-0727-1930190853.us-west-2.elb.amazonaws.com",
+        "instances": [
+            {
+                "Name": "identity-dev-stage-dbwrite-0727",
+                "id": "i-ba791c8d",
+                "private_ip_address": "10.148.25.241"
+            },
+            {
+                "Name": "identity-dev-stage-dbwrite-0727",
+                "id": "i-bc791c8b",
+                "private_ip_address": "10.148.27.216"
+            },
+            {
+                "Name": "identity-dev-stage-dbwrite-0727",
+                "id": "i-be791c89",
+                "private_ip_address": "10.148.29.32"
+            }
+        ]
+    },
+    "diresworb-org-0727": {
+        "dns_name": "diresworb-org-0727-705210295.us-west-2.elb.amazonaws.com",
+        "instances": [
+            {
+                "Name": "identity-dev-stage-webhead-0727",
+                "id": "i-44791c73",
+                "private_ip_address": "10.148.25.17"
+            },
+            {
+                "Name": "identity-dev-stage-webhead-0727",
+                "id": "i-46791c71",
+                "private_ip_address": "10.148.27.196"
+            },
+            {
+                "Name": "identity-dev-stage-webhead-0727",
+                "id": "i-40791c77",
+                "private_ip_address": "10.148.25.19"
+            },
+            {
+                "Name": "identity-dev-stage-webhead-0727",
+                "id": "i-4e791c79",
+                "private_ip_address": "10.148.25.18"
+            },
+            {
+                "Name": "identity-dev-stage-webhead-0727",
+                "id": "i-58791c6f",
+                "private_ip_address": "10.148.27.197"
+            },
+            {
+                "Name": "identity-dev-stage-webhead-0727",
+                "id": "i-5a791c6d",
+                "private_ip_address": "10.148.29.99"
+            },
+            {
+                "Name": "identity-dev-stage-webhead-0727",
+                "id": "i-5c791c6b",
+                "private_ip_address": "10.148.29.101"
+            },
+            {
+                "Name": "identity-dev-stage-webhead-0727",
+                "id": "i-5e791c69",
+                "private_ip_address": "10.148.29.100"
+            }
+        ]
+    },
+    "google-login-anosrep-org-0727": {
+        "dns_name": "google-login-anosrep-org-0727-830901590.us-west-2.elb.amazonaws.com",
+        "instances": [
+            {
+                "Name": "identity-dev-stage-bridge-gmail-0727",
+                "id": "i-48791c7f",
+                "private_ip_address": "10.148.29.198"
+            },
+            {
+                "Name": "identity-dev-stage-bridge-gmail-0727",
+                "id": "i-b4791c83",
+                "private_ip_address": "10.148.27.32"
+            }
+        ]
+    },
+    "keysign-0727": {
+        "dns_name": "internal-keysign-0727-864347679.us-west-2.elb.amazonaws.com",
+        "instances": [
+            {
+                "Name": "identity-dev-stage-keysign-0727",
+                "id": "i-b6791c81",
+                "private_ip_address": "10.148.29.127"
+            },
+            {
+                "Name": "identity-dev-stage-keysign-0727",
+                "id": "i-b2791c85",
+                "private_ip_address": "10.148.27.152"
+            }
+        ]
+    },
+    "w-anosrep-org-0727": {
+        "dns_name": "w-anosrep-org-0727-1042885409.us-west-2.elb.amazonaws.com",
+        "instances": [
+            {
+                "Name": "identity-dev-stage-webhead-0727",
+                "id": "i-40791c77",
+                "private_ip_address": "10.148.25.19"
+            },
+            {
+                "Name": "identity-dev-stage-webhead-0727",
+                "id": "i-44791c73",
+                "private_ip_address": "10.148.25.17"
+            },
+            {
+                "Name": "identity-dev-stage-webhead-0727",
+                "id": "i-46791c71",
+                "private_ip_address": "10.148.27.196"
+            },
+            {
+                "Name": "identity-dev-stage-webhead-0727",
+                "id": "i-4e791c79",
+                "private_ip_address": "10.148.25.18"
+            },
+            {
+                "Name": "identity-dev-stage-webhead-0727",
+                "id": "i-58791c6f",
+                "private_ip_address": "10.148.27.197"
+            },
+            {
+                "Name": "identity-dev-stage-webhead-0727",
+                "id": "i-5a791c6d",
+                "private_ip_address": "10.148.29.99"
+            },
+            {
+                "Name": "identity-dev-stage-webhead-0727",
+                "id": "i-5c791c6b",
+                "private_ip_address": "10.148.29.101"
+            },
+            {
+                "Name": "identity-dev-stage-webhead-0727",
+                "id": "i-5e791c69",
+                "private_ip_address": "10.148.29.100"
+            }
+        ]
+    },
+    "w-login-anosrep-org-0727": {
+        "dns_name": "w-login-anosrep-org-0727-211486226.us-west-2.elb.amazonaws.com",
+        "instances": [
+            {
+                "Name": "identity-dev-stage-webhead-0727",
+                "id": "i-40791c77",
+                "private_ip_address": "10.148.25.19"
+            },
+            {
+                "Name": "identity-dev-stage-webhead-0727",
+                "id": "i-44791c73",
+                "private_ip_address": "10.148.25.17"
+            },
+            {
+                "Name": "identity-dev-stage-webhead-0727",
+                "id": "i-46791c71",
+                "private_ip_address": "10.148.27.196"
+            },
+            {
+                "Name": "identity-dev-stage-webhead-0727",
+                "id": "i-4e791c79",
+                "private_ip_address": "10.148.25.18"
+            },
+            {
+                "Name": "identity-dev-stage-webhead-0727",
+                "id": "i-58791c6f",
+                "private_ip_address": "10.148.27.197"
+            },
+            {
+                "Name": "identity-dev-stage-webhead-0727",
+                "id": "i-5a791c6d",
+                "private_ip_address": "10.148.29.99"
+            },
+            {
+                "Name": "identity-dev-stage-webhead-0727",
+                "id": "i-5c791c6b",
+                "private_ip_address": "10.148.29.101"
+            },
+            {
+                "Name": "identity-dev-stage-webhead-0727",
+                "id": "i-5e791c69",
+                "private_ip_address": "10.148.29.100"
+            }
+        ]
+    }
+}
+instance_ip_list
+"10.148.29.40 10.148.29.5 10.148.29.198 10.148.29.99 10.148.27.197 10.148.27.216 10.148.29.127 10.148.25.18 10.148.29.32 10.148.27.152 10.148.27.178 10.148.29.100 10.148.26.59 10.148.25.241 10.148.27.32 10.148.25.19 10.148.25.68 10.148.29.101 10.148.25.17 10.148.25.150 10.148.25.210 10.148.26.71 10.148.27.196 10.148.27.57"
+```
