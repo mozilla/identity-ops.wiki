@@ -621,46 +621,47 @@ load balancers
 }
 ```
 
-# Stack 0805 : us-west-2 : prod
+
+# Stack 0807 : us-west-2 : prod
 ```
 load balancers
 {
-    "dbwrite-0805": {
-        "dns_name": "internal-dbwrite-0805-1987453605.us-west-2.elb.amazonaws.com"
+    "dbwrite-0807": {
+        "dns_name": "internal-dbwrite-0807-1372897149.us-west-2.elb.amazonaws.com"
     },
-    "gmail-login-persona-org-0805": {
-        "dns_name": "gmail-login-persona-org-0805-265690513.us-west-2.elb.amazonaws.com"
+    "gmail-login-persona-org-0807": {
+        "dns_name": "gmail-login-persona-org-0807-2028317901.us-west-2.elb.amazonaws.com"
     },
-    "keysign-0805": {
-        "dns_name": "internal-keysign-0805-1032060661.us-west-2.elb.amazonaws.com"
+    "keysign-0807": {
+        "dns_name": "internal-keysign-0807-1347369607.us-west-2.elb.amazonaws.com"
     },
-    "persona-org-0805": {
-        "dns_name": "persona-org-0805-914764092.us-west-2.elb.amazonaws.com"
+    "persona-org-0807": {
+        "dns_name": "persona-org-0807-1820836498.us-west-2.elb.amazonaws.com"
     },
-    "yahoo-login-persona-org-0805": {
-        "dns_name": "yahoo-login-persona-org-0805-278508660.us-west-2.elb.amazonaws.com"
+    "yahoo-login-persona-org-0807": {
+        "dns_name": "yahoo-login-persona-org-0807-5516915.us-west-2.elb.amazonaws.com"
     }
 }
 ```
 
-# Stack 0805 : us-east-1 : prod
+# Stack 0807 : us-east-1 : prod
 ```
 load balancers
 {
-    "dbwrite-0805": {
-        "dns_name": "internal-dbwrite-0805-1778816711.us-east-1.elb.amazonaws.com"
+    "dbwrite-0807": {
+        "dns_name": "internal-dbwrite-0807-592505300.us-east-1.elb.amazonaws.com"
     },
-    "gmail-login-persona-org-0805": {
-        "dns_name": "gmail-login-persona-org-0805-1303354555.us-east-1.elb.amazonaws.com"
+    "gmail-login-persona-org-0807": {
+        "dns_name": "gmail-login-persona-org-0807-442805059.us-east-1.elb.amazonaws.com"
     },
-    "keysign-0805": {
-        "dns_name": "internal-keysign-0805-1072367458.us-east-1.elb.amazonaws.com"
+    "keysign-0807": {
+        "dns_name": "internal-keysign-0807-1682003404.us-east-1.elb.amazonaws.com"
     },
-    "persona-org-0805": {
-        "dns_name": "persona-org-0805-693732933.us-east-1.elb.amazonaws.com"
+    "persona-org-0807": {
+        "dns_name": "persona-org-0807-903412832.us-east-1.elb.amazonaws.com"
     },
-    "yahoo-login-persona-org-0805": {
-        "dns_name": "yahoo-login-persona-org-0805-2119911120.us-east-1.elb.amazonaws.com"
+    "yahoo-login-persona-org-0807": {
+        "dns_name": "yahoo-login-persona-org-0807-1549305610.us-east-1.elb.amazonaws.com"
     }
 }
 ```
