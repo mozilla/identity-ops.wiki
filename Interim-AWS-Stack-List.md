@@ -642,3 +642,25 @@ load balancers
     }
 }
 ```
+
+# Stack 0805 : us-east-1 : prod
+```
+load balancers
+{
+    "dbwrite-0805": {
+        "dns_name": "internal-dbwrite-0805-1778816711.us-east-1.elb.amazonaws.com"
+    },
+    "gmail-login-persona-org-0805": {
+        "dns_name": "gmail-login-persona-org-0805-1303354555.us-east-1.elb.amazonaws.com"
+    },
+    "keysign-0805": {
+        "dns_name": "internal-keysign-0805-1072367458.us-east-1.elb.amazonaws.com"
+    },
+    "persona-org-0805": {
+        "dns_name": "persona-org-0805-693732933.us-east-1.elb.amazonaws.com"
+    },
+    "yahoo-login-persona-org-0805": {
+        "dns_name": "yahoo-login-persona-org-0805-2119911120.us-east-1.elb.amazonaws.com"
+    }
+}
+```
