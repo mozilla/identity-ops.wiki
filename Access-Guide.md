@@ -78,3 +78,12 @@ which would show you the CNAME. If the CNAME was `persona-org-0625-599714699.us-
 
 `dig login.persona.org CNAME +short`
 
+# Determining ELB Load Balancer Information
+
+To query for ELB DNS CNAMEs for a given stack run 
+
+`get_hosts -e 0703`
+
+or to get the name of a specific ELB
+
+`get_hosts -e 0703 person-org`
