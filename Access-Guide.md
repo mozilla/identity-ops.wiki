@@ -29,13 +29,14 @@ To find the ip of a target host in a [stack](#stack) use the built in `get_hosts
 
 To query the version of browserid on each host run 
 
-```for host in `get_hosts 0703 webhead`; do ssh $host "rpm -q browserid-server"; done```
+```for host in `get_hosts 0703 webhead`; do ssh ec2-user@$host "rpm -q browserid-server"; done```
 
 Or to, in parallel, get the uptime of each webhead
 
-```pssh --host "`get_hosts 0703 webhead`" --inline "uptime"```
+```pssh --user ec2-user --host "`get_hosts 0703 webhead`" --inline "uptime"```
 
 Or run chef-solo
+
 ```pssh --user ec2-user -H "`get_hosts 0730`" --timeout=0 --inline --par=10 --extra-args='-t -t -o StrictHostKeyChecking=no' 'sudo chef-solo -c /etc/chef/solo.rb -j /etc/chef/node.json --force-formatter'```
 
 To get a list of existing stacks run `get_hosts` or `get_hosts -o table`
