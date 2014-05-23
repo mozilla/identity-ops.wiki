@@ -36,7 +36,7 @@ Or to, in parallel, get the uptime of each webhead
 ```pssh --host "`get_hosts 0703 webhead`" --inline "uptime"```
 
 Or run chef-solo
-```pssh -t 0 --host "`get_hosts -0703`" --inline "chef-solo -c /etc/chef/solo.rb -j /etc/chef/node.json"```
+```pssh --user ec2-user -H "`get_hosts 0730`" --timeout=0 --inline --par=10 --extra-args='-t -t -o StrictHostKeyChecking=no' 'sudo chef-solo -c /etc/chef/solo.rb -j /etc/chef/node.json --force-formatter'```
 
 To get a list of existing stacks run `get_hosts` or `get_hosts -o table`
 
