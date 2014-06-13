@@ -1,3 +1,3 @@
-Welcome to the identity-ops wiki!
-
-* [Amazon VPC info](https://github.com/mozilla/identity-ops/wiki/Amazon-VPC)
+This wiki space is deprecated. You can find the contents of this wiki in these new locations
+* Access Guide : [Accessing hosts and services](https://github.com/mozilla/identity-ops/blob/master/docs/access.rst) and [Monitoring](https://github.com/mozilla/identity-ops/blob/master/docs/monitor.rst)
+* [How to build a Persona base AMI](https://github.com/mozilla/identity-ops/blob/master/docs/persona_ami.rst)
